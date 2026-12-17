@@ -117,6 +117,14 @@
     "Boundary": {
       "sha256": "1bab3c9194b02f3b5101311cfbd483010dbe8749489a97d45c08171dbe2d005a",
       "axioms": "'Detection.sharp_region' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.outside_region' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Announcement": {
+      "sha256": "00f8fae66b65a429d5877fc914b921e58d173951367dc91fe01295100aa129fc",
+      "axioms": "'Detection.cubic_attainment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.exact_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.one_in_thousand_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.ten_percent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.public_claim' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Witness": {
+      "sha256": "fc7d2b1cb5943e2f3f819ada5a6b3fdfbd0e7de7bc4738bcb32c9852105ba856",
+      "axioms": "'Detection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
     }
   }
 }

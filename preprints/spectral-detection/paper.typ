@@ -1,7 +1,7 @@
-#set document(title: "Spectral curvature and the certification of positive spectral thresholds", author: "Nshipyard")
+#set document(title: "Sharp Spectral Detection Bounds Under Deterministic Measurement Errors", author: "Nshipyard")
 #set page(paper:"us-letter",margin:(top:0.95in,bottom:0.9in,x:0.95in),
-header:context if counter(page).get().first()>1 [#text(size:8pt,fill:rgb("245a63"))[NSHIPYARD #h(1fr) SPECTRAL CURVATURE / RESEARCH DRAFT] #line(length:100%,stroke:0.45pt+rgb("9db4b7"))],
-footer:context [#text(size:8pt,fill:rgb("245a63"))[16 DECEMBER 2026  /  REVIEW DRAFT v0.4 #h(1fr) #counter(page).display("1 / 1",both:true)]])
+header:context if counter(page).get().first()>1 [#text(size:8pt,fill:rgb("245a63"))[NSHIPYARD #h(1fr) SPECTRAL DETECTION / RESEARCH DRAFT] #line(length:100%,stroke:0.45pt+rgb("9db4b7"))],
+footer:context [#text(size:8pt,fill:rgb("245a63"))[17 DECEMBER 2026  /  REVIEW DRAFT v0.5 #h(1fr) #counter(page).display("1 / 1",both:true)]])
 #set text(size:11pt,font:"Libertinus Serif")
 #set par(justify:true,leading:0.65em)
 #let teal=rgb("175661")
@@ -9,11 +9,13 @@ footer:context [#text(size:8pt,fill:rgb("245a63"))[16 DECEMBER 2026  /  REVIEW D
 #let boxnote(body)=block(fill:rgb("eef5f4"),inset:11pt,width:100%,stroke:(left:2pt+teal),body)
 #text(size:9pt,fill:teal,weight:"bold")[NSHIPYARD   /   SPECTRAL THEORY]
 #v(10pt)
-#text(size:22pt,weight:"bold",fill:teal)[Spectral curvature and the certification #linebreak() of positive spectral thresholds]
+#text(size:22pt,weight:"bold",fill:teal)[Sharp Spectral Detection Bounds Under #linebreak() Deterministic Measurement Errors]
 #v(6pt)
-#text(size:14pt)[Nshipyard] #h(10pt) #text(size:10pt)[Research Director: Richardson Dackam] #h(1fr) #text(size:10pt)[16 December 2026]
+#text(size:14pt)[Nshipyard] #h(10pt) #text(size:10pt)[Research Director: Richardson Dackam] #h(1fr) #text(size:10pt)[17 December 2026]
 #v(10pt)
-*Abstract.* How much spectral weight near zero energy can escape a finite sequence of Euclidean measurements? We consider positive normalized spectral measures and a specified lower bound on energy. We show that a robust finite test against a class of alternatives exists exactly when every alternative places a common positive weight beyond a common transfer cutoff margin. For the full class with that guarantee we compute the exact worst-case detection threshold by Chebyshev interpolation. We give a matching deterministic-error formula and characterize exactly when it is attained by a single inequality at the leftmost node, and a convex separation test for arbitrary error boxes. Gapless measures with no zero-energy atom approach the sharp obstruction. A dyadic curvature identity explains why an apparent decay rate cannot by itself supply the required guarantee.
+*Abstract.* How much slow decay can a finite experiment miss? For normalized positive spectral measures we bound the weight beyond a specified transfer cutoff that can share a reported moment sequence with a faster spectrum. Each raw moment has its own absolute error allowance. We reduce the conditions for attaining the Chebyshev bound to a single weighted sum of those allowances. If the test fails, the formula overestimates the maximum hidden weight. We give a separate decision test for arbitrary error bounds.
+
+#boxnote[*Example.* With three readings and the cutoffs of Section 6, exact data can hide $2/27$ of the initial weight. With error up to 0.1% of the initial total per reading, the maximum rises to about 10.99%. At 0.2% the formula gives about 14.58%, but no admissible pair reaches that value.]
 
 = 1. Which question can a finite experiment answer?
 
@@ -91,7 +93,7 @@ $ J(f)=eta min_([s,1]) f+(1-eta) min_([a,1]) f-max_([a,r]) f-2 sum_(k=1)^N e_k |
 This criterion permits optimization over all degrees up to $N$. When a sign fails the Chebyshev upper bound is strictly unattainable.
 
 #pagebreak()
-== 4.2 Equality and the first node
+== 4.2 When does the formula give the true maximum?
 
 *Completion of Theorem 3.* Write $mu$ for the null law and $nu$ for the alternative. Put $t=nu([s,1])$. The entire bound is
 $ t(1+D)-1 <= integral P dif nu <= integral P dif mu + 2b <= 1+2b. $
@@ -99,7 +101,7 @@ At $t=h$ all inequalities are equalities. Thus $mu$ lives on the contacts $P=1$ 
 
 Every root of $P$ lies strictly between $a$ and $r$ and is positive. The leading coefficient is positive. Expanding the product of linear factors therefore gives $"sgn"(p_k)=(-1)^(N-k)$ with no zero coefficients. Equality forces each raw moment of $nu$ minus that of $mu$ to equal $L(x^k)$, including coordinates of zero radius. Consequently the signed law $mu-nu+h delta_s$ integrates every polynomial $f$ of degree at most $N$ to $h f(s)-L(f)$. This law is supported on the grid. Testing the cardinal polynomials gives exactly $w_i$. Its two parts have disjoint contacts, forcing their signs and uniquely recovering both probability laws. #h(1fr) $square$
 
-*Corollary (one inequality).* For each node define
+*Main criterion (consequence of Theorem 3).* For each node define
 $ Q_i(u)=product_(j != i) (u+x_j)/(s-x_j), quad c_(i k)=[u^k]Q_i(u), quad A_k=(1+D)c_(0 k)-|p_k|. $
 Then $A_k>0$ and the exact validity region of the formula is
 #boxnote[$ sum_(k=1)^N A_k e_k <= 1. $]
@@ -108,7 +110,7 @@ Then $A_k>0$ and the exact validity region of the formula is
 $ Q_i(u)-Q_j(u) = ((x_j-x_i)(s+u))/((s-x_j)(s-x_i)) product_(l != i,j) (u+x_l)/(s-x_l). $
 Every coefficient is nonnegative. Thus the leftmost row imposes the strongest condition for any nonnegative error radii. Substituting $h$ gives the displayed inequality. Interpolation gives $|p_k|=sum_i |ell_i(s)| c_(i k)$ and $D=sum_i |ell_i(s)|$, so $A_k>=c_(0 k)>0$ since the product for $Q_0$ omits the only possible zero node. #h(1fr) $square$
 
-Outside this region every feasible pair has mass strictly below $h$. Weak compactness of the pair set and upper semicontinuity of mass on a closed tail ensure attainment of its true maximum. The formula does not compute that new maximum. The error coordinates here are raw powers. A change of polynomial basis generally changes a box into a correlated error set.
+The left side adds the individual error allowances with weights determined by the cutoffs and the number of moments. At or below one, some pair realizes the bound. Above one, every feasible pair has mass strictly below $h$. Weak compactness of the pair set and upper semicontinuity of mass on a closed tail ensure attainment of its true maximum. The formula does not compute that new maximum. The error coordinates here are raw powers. A change of polynomial basis generally changes a box into a correlated error set.
 
 #pagebreak()
 = 5. What three-time curvature can certify
@@ -160,5 +162,5 @@ A direct sum with an unobserved gapless sector leaves every measured moment unch
 #link("https://arxiv.org/abs/2408.11766")[[2] S. Lawrence, _Model-free spectral reconstruction via Lagrange duality_, arXiv:2408.11766.] #linebreak()
 #link("https://arxiv.org/abs/cond-mat/0609331")[[3] D. C. Johnston, _Stretched exponential relaxation arising from a continuous sum of exponential decays_, arXiv:cond-mat/0609331.] #linebreak()
 #link("https://www.ism.ac.jp/editsec/aism/pdf/s10463-019-00736-0.pdf#page=4")[[4] H. Dette, V. B. Melas and P. Shpilev, _Ann. Inst. Stat. Math._ 73 (2021), 61–82, Thm. 1 (Elfving’s theorem).] #linebreak()
-*Disclosure.* GPT-6.3 Astra via OpenAI Codex assisted with mathematics, code and writing. Gemini 4 Neon and Claude Opus 5.5 critiqued v0.2 and suggested the converse. Gemini computed the cubic boundary. See the Lean index for formal scope. Expert review and priority assessment remain open.
+*Disclosure.* GPT-6.3 Astra via OpenAI Codex assisted with mathematics, code and writing. Gemini 4 Neon and Claude Opus 5.5 critiqued v0.2 and suggested the converse. Gemini computed the cubic boundary. See the Lean index for formal scope. Expert review and priority assessment remain open. Manuscript licensed under CC BY 4.0.
 ]

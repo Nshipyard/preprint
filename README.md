@@ -2,11 +2,11 @@
 
 **Research Director: Richardson Dackam**
 
-[Spectral curvature and the certification of positive spectral thresholds](preprints/spectral-detection/paper.pdf) · v0.4
+[Sharp Spectral Detection Bounds Under Deterministic Measurement Errors](preprints/spectral-detection/paper.pdf) · v0.5
 
 Independent review and the prior-art assessment are pending. [Lean replay instructions](verification/README.md)
 
-## Licenses for spectral detection v0.4
+## Licenses for spectral detection v0.5
 
 The manuscript (`paper.pdf` and `paper.typ`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Nshipyard, cite the title and version, link the license and indicate any changes.
 

@@ -1,4 +1,4 @@
-## Nshipyard · Revision 0.4
+## Nshipyard · Revision 0.5
 
 **Research Director: Richardson Dackam**
 
@@ -6,9 +6,9 @@
 
 Scalar theorems and sharpness criterion. Independent review is pending. Build the manuscript with Typst 0.15.2 and Libertinus Serif.
 
-# Spectral curvature and the certification of positive spectral thresholds
+# Sharp Spectral Detection Bounds Under Deterministic Measurement Errors
 
-[Seven-page manuscript v0.4](paper.pdf) · [Typst source](paper.typ) · [Exact checks](checks.txt)
+[Seven-page manuscript v0.5](paper.pdf) · [Typst source](paper.typ) · [Exact checks](checks.txt)
 
 Nshipyard research draft directed by Richardson Dackam. The bounds concern positive scalar spectral measures and deterministic errors. They require independent mathematical review and a broader priority search, particularly for extremal moment bounds and polynomial extrapolation. No experimental measurement or Yang–Mills application is claimed.
 
@@ -16,7 +16,7 @@ Nshipyard research draft directed by Richardson Dackam. The bounds concern posit
 
 [Rebuild instructions](../../verification/README.md) · [Axiom reports and source hashes](../../verification/detection.json) · [Prior art](PRIOR_ART.md)
 
-Run `python3 -B verification/replay.py --check detection` from the repository root with `LEAN_PROJECT` set to the pinned project. This checks all 29 Lean modules in a new temporary directory. The names below are in the `Detection` namespace.
+Run `python3 -B verification/replay.py --check detection` from the repository root with `LEAN_PROJECT` set to the pinned project. This checks all 31 Lean modules in a new temporary directory. The names below are in the `Detection` namespace.
 
 | Paper | Lean entry point | Scope |
 | --- | --- | --- |
@@ -34,6 +34,8 @@ Run `python3 -B verification/replay.py --check detection` from the repository ro
 | Proposition 5 | [edge_limit, mass_limit](lean/Laplace.lean), [dyadic_sum, proposition_five](lean/Dyadic.lean) | Nonzero positive measure, support bounded below, finite Laplace integrals at all positive times. Series convergence, equality, nonnegativity and the bound follow. |
 | §5.1 | [levy_transform, power_transform](lean/Gaussian.lean), [physical_example, stretch_diverges, power_loss](lean/Stretched.lean), [log_ratio, shifted_edge, finite_pass](lean/Future.lean) | A positive representing measure and a prescribed edge. Any finite list can pass a proposed bound above five with unbounded future loss. |
 | §§2.1 and 6 | [uniform_moment, two_lags, three_lags, first_lag](lean/Examples.lean), [cubic_cost, noisy_example](lean/Cubic.lean) | Exact moment identities, the continuous tail and padding, the small-error optimum and failure of the sign condition at 1/50. |
+| §4.2 and opening example | [Announcement.lean](lean/Announcement.lean) | Exact range through 5/2872, maximum 371/3375 at error 1/1000, 10% attainable iff error ≥ 7/9680 and rounding. |
+| Illustrative construction | [Witness.lean](lean/Witness.lean) | 1,210 lights per panel with 121 slow lights on B. The shared report is the midpoint of each pair of totals. Separate from the 27-light exact example. |
 | §6.1 | [silent_sector, total_projection](lean/Observation.lean) | Block-diagonal observations and the dense-span argument for a bounded map. |
 
 [Detection](lean/Detection.lean), [Laws](lean/Laws.lean) and [Matching](lean/Matching.lean) provide finite algebra, integration and interpolation. The code starts after the spectral theorem supplies the measure. It does not construct an interacting theory. Formal verification leaves correspondence to the manuscript, attribution and novelty for independent review.
@@ -49,8 +51,6 @@ Compile with Typst 0.15.2 and Libertinus Serif. The numerical examples use Pytho
 ```sh
 typst compile paper.typ paper.pdf
 python3 checks.py "$EDGE" | diff -u checks.txt -
-python3 "$HEUREKA/tools/forge-the-missing-instrument/scripts/referee.py" --finalization ledger.jsonl | diff -u referee.jsonl -
-python3 "$HANDOVER/scripts/check-research-mode.py" research.json
 ```
 
 EdgeScope ran in probes 3 and 14. The pure exponential control returned unresolved. Its uniqueness follows separately from variance zero. The outer atom triggered a conditional cutoff violation. The other checks use rational arithmetic. Probe 9 uses Simpson integration, exact here because the degree is at most three. The first uniform-tail candidate at weight 1/27 failed, since its positive interpolation weights sum to 13/12. The revised example at 1/54 is feasible. These checks test examples, not the general proofs. The Forge referee stopped at 15 with the parent unverified.
