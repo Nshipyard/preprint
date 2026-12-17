@@ -4,6 +4,12 @@
 
 [Sharp Spectral Detection Bounds Under Deterministic Measurement Errors](preprints/spectral-detection/paper.pdf) · v0.5
 
+Published 17 December 2026 · [DOI 10.5281/zenodo.25335276](https://doi.org/10.5281/zenodo.25335276)
+
+Three perfect readings can miss a slow component worth 7.41% of the initial signal in our model. We derive an explicit inequality that determines when the detection bound remains attainable under deterministic measurement errors.
+
+[Lean proofs](preprints/spectral-detection/lean) · [Proof index](preprints/spectral-detection/README.md) · [Prior art and scope](preprints/spectral-detection/PRIOR_ART.md)
+
 Independent review and the prior-art assessment are pending. [Lean replay instructions](verification/README.md)
 
 ## Licenses for spectral detection v0.5
