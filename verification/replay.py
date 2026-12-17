@@ -9,7 +9,7 @@ REV="81a5d257c8e410db227a6665ed08f64fea08e997"
 GROUPS={'detection': (S/'lean',
         'Detection Matching Laws Extrema Sharp Contract Stability Visibility '
         'Bodies Boxes Laplace Dyadic Gapless Endpoints Gaussian Stretched '
-        'Interior ContinuousTests Examples Cubic Contact Sampling Future Observation NodeRows LeftNode Converse Equality Boundary Announcement Witness')}
+        'Interior ContinuousTests Examples Cubic Contact Sampling Future Observation NodeRows LeftNode Converse Equality Boundary Announcement Witness Attainment')}
 NAMES={'detection':'Detection'}
 ALLOWED={'propext','Classical.choice','Quot.sound'}
 

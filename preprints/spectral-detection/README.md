@@ -16,7 +16,7 @@ Nshipyard research draft directed by Richardson Dackam. The bounds concern posit
 
 [Rebuild instructions](../../verification/README.md) · [Axiom reports and source hashes](../../verification/detection.json) · [Prior art](PRIOR_ART.md)
 
-Run `python3 -B verification/replay.py --check detection` from the repository root with `LEAN_PROJECT` set to the pinned project. This checks all 31 Lean modules in a new temporary directory. The names below are in the `Detection` namespace.
+Run `python3 -B verification/replay.py --check detection` from the repository root with `LEAN_PROJECT` set to the pinned project. This checks all 32 Lean modules in a new temporary directory. The names below are in the `Detection` namespace.
 
 | Paper | Lean entry point | Scope |
 | --- | --- | --- |
@@ -29,7 +29,8 @@ Run `python3 -B verification/replay.py --check detection` from the repository ro
 | Theorem 3 | [sharp_noisy](lean/Sharp.lean), [sharp_near_zero](lean/Stability.lean) | Attainment under the sign test and a neighborhood of stable errors. The zeroth error is zero. |
 | §4.2 | [saturation](lean/Converse.lean), [sign_necessary](lean/Equality.lean) | Equality forces all moment differences and opposite contact sets. |
 | §4.2 | [nodeRow_antitone](lean/NodeRows.lean), [left_node_iff](lean/LeftNode.lean) | Coefficient ordering on the nonnegative grid and its reduction to one linear inequality. |
-| §4.2 | [sharp_region, outside_region, unique_pair](lean/Boundary.lean) | Exact characterization of attainment, strict failure for each feasible pair outside the region and uniqueness of both laws at equality. The compactness observation about the supremum is separate. |
+| §4.2 | [sharp_region, outside_region, unique_pair](lean/Boundary.lean) | Exact characterization of attainment, strict failure for each feasible pair outside the region and uniqueness of both laws at equality. |
+| §4.2 | [maximum_exists, strict_supremum](lean/Attainment.lean) | A maximizing pair exists for nonnegative radii. Outside the sharp region the actual supremum lies strictly below the formula. This gives no numerical size for the difference. |
 | Proposition 4 | [proposition_four](lean/Boxes.lean), [compact_body](lean/Bodies.lean) | Both directions for an arbitrary decision rule and a separating polynomial. Set the zeroth box radius to zero for the paper. |
 | Proposition 5 | [edge_limit, mass_limit](lean/Laplace.lean), [dyadic_sum, proposition_five](lean/Dyadic.lean) | Nonzero positive measure, support bounded below, finite Laplace integrals at all positive times. Series convergence, equality, nonnegativity and the bound follow. |
 | §5.1 | [levy_transform, power_transform](lean/Gaussian.lean), [physical_example, stretch_diverges, power_loss](lean/Stretched.lean), [log_ratio, shifted_edge, finite_pass](lean/Future.lean) | A positive representing measure and a prescribed edge. Any finite list can pass a proposed bound above five with unbounded future loss. |

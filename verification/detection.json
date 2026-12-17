@@ -125,6 +125,10 @@
     "Witness": {
       "sha256": "fc7d2b1cb5943e2f3f819ada5a6b3fdfbd0e7de7bc4738bcb32c9852105ba856",
       "axioms": "'Detection.witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Attainment": {
+      "sha256": "e5b374590a3993578d6bf3f3d53245024ece066ffd65b992fd6c7bc6a9bcc55d",
+      "axioms": "'Detection.maximum_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.strict_supremum' depends on axioms: [propext, Classical.choice, Quot.sound]"
     }
   }
 }
