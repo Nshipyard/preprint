@@ -1,0 +1,122 @@
+{
+  "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+  "compiler": "Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)",
+  "files": {
+    "Detection": {
+      "sha256": "39fc3e155a8185cb23e0532eaa6d3493039aaa2b5741e5c086fd36f2118fb4ff",
+      "axioms": "'Detection.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.matchMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.record' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Matching": {
+      "sha256": "8fcf2d685dd2d07d3d37b9464cb6979046116aec5f4b6e8c743e50d0700f9d20",
+      "axioms": "'Detection.interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.moments' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.totals' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Laws": {
+      "sha256": "c071130e5fadde3d2abcde8fc9b49413250aa99ccd377a30cfba06b59f1dcec0",
+      "axioms": "'Detection.discrete_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.discrete_test' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.outer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Extrema": {
+      "sha256": "6b1263bcc7cd8facd8e754a3f72d98776dca08eeba8cbfb972c04b16ff9c5e0d",
+      "axioms": "'Detection.detector_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_abs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_gt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_cosh' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.node_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.node_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_node' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.basis_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Sharp": {
+      "sha256": "8179ae4ceaca827b37b6dedfad25289d6773a3f33d251e1b8e7bb85e57130fec",
+      "axioms": "'Detection.sharp_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.sharp_noisy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Contract": {
+      "sha256": "1100567f6f55f7edbefb19f6c09628916251d4e67f4b7895dd67aecba609932a",
+      "axioms": "'Detection.manuscript_two' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Stability": {
+      "sha256": "268e0a8c3582a174a08c2f666d29abb0c79b3512e9998b1e63fde08b5f1fce2b",
+      "axioms": "'Detection.stable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.sharp_near_zero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Visibility": {
+      "sha256": "78a47731402bf4403734a5900cd510d503518ee595c824479b2c193844d2fa20",
+      "axioms": "'Detection.clamp_law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.clamp_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.visibility' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Bodies": {
+      "sha256": "dbe5d9dea13c714ff188e5ff72e1785e4919b7c2db4d5f098e1356b732340623",
+      "axioms": "'Detection.compact_body' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.convex_body' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.tail_mix' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Boxes": {
+      "sha256": "273bdfb2c2b111ccc389af85fa208c411587a74e2a632b25487bfcdf67382ac0",
+      "axioms": "'Detection.proposition_four' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Laplace": {
+      "sha256": "7d43a106c2ceec85c5ed907bd185350d460ef788575ec29cf5daeb5c4e81fe17",
+      "axioms": "'Detection.edge_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.mass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.loss_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Dyadic": {
+      "sha256": "8067549fc7153b548b59bb1ae10eef8e07ea2cde851051801155eb120481ba84",
+      "axioms": "'Detection.dyadic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.proposition_five' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.shift_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Gapless": {
+      "sha256": "405fb45685897da411b609b8287c81d49d39cd6c429334d01c80c299bfb10ffa",
+      "axioms": "'Detection.gapless_match' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Endpoints": {
+      "sha256": "5fe827043028778bcadc5cf8ad68f4badef941b629d89d8fc092e766b0e57de2",
+      "axioms": "'Detection.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.equality_support' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.avoid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Gaussian": {
+      "sha256": "b55bb3c89519e2b07f9a694354c8dffc445f6372ccee0b4034f3d455d4012439",
+      "axioms": "'Detection.reciprocal_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.levy_transform' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.power_transform' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Stretched": {
+      "sha256": "fc6a52fe0516fa228760e99df173df548e06f5d65cacc4dd15e2cd1bc803f92e",
+      "axioms": "'Detection.physical_example' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.stretch_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.shifted_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.power_loss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Interior": {
+      "sha256": "69889528ee71a996026bf1ddab9dcb1f19eb2a55f9561dea31dc2366c8bed4da",
+      "axioms": "'Detection.interior_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.interior_imitation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "ContinuousTests": {
+      "sha256": "f6237e7cbcbe6b17a986e5df134e5804c910b598937e2dfc8bb006682e8ee102",
+      "axioms": "'Detection.continuous_tests' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Examples": {
+      "sha256": "d1ad82abc6b3ead5c40079fc4fab9566acbfc33117c34094b107ef5cead3a889",
+      "axioms": "'Detection.uniform_moment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.two_lags' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.three_lags' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.first_lag' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Cubic": {
+      "sha256": "06f3b17a980ef7f9968205bf480a7b2e822ce5d18ffc8ae250208e6150aecf59",
+      "axioms": "'Detection.cubic_detector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.cubic_cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.noisy_example' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Contact": {
+      "sha256": "e9f6a646eeb9ac64b7c2a82c9d16c9b08c9bfabc08dac87c373e23c7409d77b2",
+      "axioms": "'Detection.contact' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Sampling": {
+      "sha256": "f3bac7522763d8dc931a6bc924ea62859cc193fa3356725665cfbdbd38dbf866",
+      "axioms": "'Detection.sampling' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.energy_cut' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Future": {
+      "sha256": "db6fbf2e082fb837b82de40101a0ac756bdd9689546a156a42c3521c73daf122",
+      "axioms": "'Detection.log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.shifted_edge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.finite_pass' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Observation": {
+      "sha256": "f4e60490e3acd2c13c3f72e8b2e7552f8bf293a8523ec2fed0b26ca01d7028b8",
+      "axioms": "'Detection.silent_sector' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.total_projection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "NodeRows": {
+      "sha256": "76227a89fc53a5e487825e71e65bc1e23914e0aa67ea4800249f36673ba7598a",
+      "axioms": "'Detection.nodeRow_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.nodeRow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.nodeRow_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.nodeRow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "LeftNode": {
+      "sha256": "350cf44c5c0ea9e89bd9a92b45b19c9f7ea234299e6e0f8afd08a3abeaf71a6f",
+      "axioms": "'Detection.detector_coeff_alternates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.detector_coeff_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.leftPrice_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.left_node_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.sharp_left_node' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Converse": {
+      "sha256": "d02e041a0de4053dc16e41eb1c7309b8395e24c40e41e1c17f2897c6d00ee6d8",
+      "axioms": "'Detection.detector_contact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Equality": {
+      "sha256": "9da8cfd8c19a245725872d412a97012f2197215b79aeac408661c7e67707d87f",
+      "axioms": "'Detection.equality_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.equality_sets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.sign_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.unique_extremizers' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Boundary": {
+      "sha256": "1bab3c9194b02f3b5101311cfbd483010dbe8749489a97d45c08171dbe2d005a",
+      "axioms": "'Detection.sharp_region' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.outside_region' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Detection.unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  }
+}

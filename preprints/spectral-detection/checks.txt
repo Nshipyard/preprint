@@ -1,0 +1,15 @@
+01 PASS uniform tail below tolerance
+02 PASS exact gapless match ['89/300', '5/12', '83/300'] plus 1/100 uniform
+03 PASS pure exponential UNRESOLVED
+04 PASS collapsing margin
+05 PASS clip cost bounded
+06 PASS monomial crosses at 6
+07 PASS threshold 2/27
+08 PASS exact pair weights ['-5/27', '4/9', '-20/27', '5/9']
+09 PASS continuous tail 1/54 with common padding 11/24
+10 PASS cubic coefficient cost 484
+11 PASS noisy threshold 2621/33750
+12 PASS large-error sign failure
+13 PASS curvature invariant under energy translation
+14 PASS outer atom CUTOFF VIOLATED IF INPUT VALID
+15 PASS late ratio exceeds 0.98 despite first ratio 0.5

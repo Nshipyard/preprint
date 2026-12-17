@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the specific manuscript and revision used."
+authors:
+  - name: Nshipyard
+title: "Spectral curvature and the certification of positive spectral thresholds"
+version: "0.4"
+url: "https://github.com/Nshipyard/preprint/blob/main/preprints/spectral-detection/paper.pdf"
