@@ -8,6 +8,13 @@
 
 ## Released preprints
 
+### 20 December 2026 · Lattice observations and noise v1
+
+- [A nine-position contrast test from short SU(2) loop traces](preprints/nine-positions/paper.pdf) · [Lean and scope](preprints/nine-positions/README.md) · [Prior work](preprints/nine-positions/PRIOR_ART.md)
+- [Independent link noise preserves a critical SU(2) correlation](preprints/central-noise/paper.pdf) · [Lean and scope](preprints/central-noise/README.md) · [Prior work](preprints/central-noise/PRIOR_ART.md)
+
+Both preprints include partial Lean proofs. Independent review is pending. Manuscripts and notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code uses [MIT](LICENSE-MIT).
+
 ### 20 December 2026 · Wilson lattice preprints v1
 
 - [A uniform lower bound for two-slice plaquette variance in SU(2) lattice gauge theory](preprints/wilson-variance/paper.pdf) · [Proofs and scope](preprints/wilson-variance/README.md)

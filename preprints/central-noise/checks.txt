@@ -1,0 +1,9 @@
+moments 15709/32768 175/512 alpha 0.929528810076351
+finite graph 0.0 covariance 0.0
+finite graph 0.3 covariance 2.3060383171697777e-05
+finite graph 0.929528810076351 covariance 0.050164002964868976
+kappa 0.05 two-plaquette multiplier 5.955500009742852e-16
+kappa 0.5 two-plaquette multiplier 5.4885940594557076e-08
+kappa 1 two-plaquette multiplier 1.1078813274625756e-05
+kappa 4 two-plaquette multiplier 0.0351606358185055
+kappa 10 two-plaquette multiplier 0.2834110503281027

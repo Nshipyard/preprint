@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific manuscript and revision used."
+type: article
+authors:
+  - name: Nshipyard
+title: "A nine-position contrast test from short SU(2) loop traces"
+version: "1"
+url: "https://github.com/Nshipyard/preprint/blob/main/preprints/nine-positions/paper.pdf"
+date-released: 2026-12-20
+license: CC-BY-4.0
