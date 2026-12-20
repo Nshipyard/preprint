@@ -1,5 +1,9 @@
 # Preprint history
 
+## Repository policy
+
+Added the [preprint disclaimer and publication policy](PUBLICATION_POLICY.md). No manuscript or verification archive changed.
+
 ## December 17, 2026
 
 Published [v0.5 on Zenodo](https://doi.org/10.5281/zenodo.25335276) with verification archive revision 2. Added a comparison with Studden (1968) to the repository. The archived manuscript is unchanged.
