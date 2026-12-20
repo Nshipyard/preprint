@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.04in,headheight=15pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,xcolor,fancyhdr,microtype}
+\definecolor{ink}{RGB}{9,63,81}
+\definecolor{teal}{RGB}{0,108,100}
+\usepackage[colorlinks=true,allcolors=teal]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{ink}Nshipyard\quad / \quad\shortname}
+\fancyhead[R]{\small\color{teal}Research manuscript \quad\thepage}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\V}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\opening}[1]{\begin{center}{\small\color{teal}\sffamily NSHIPYARD\quad / \quad MATHEMATICAL PHYSICS \quad / \quad \serial}\par\vspace{13pt}{\LARGE\bfseries\color{ink}#1\par}\vspace{12pt}\small Research Director: Richardson Dackam\\[3pt]Preprint v1 \quad $\cdot$ \quad 20 December 2026 \quad $\cdot$ \quad Independent review pending\end{center}}
+\allowdisplaybreaks
+\raggedbottom

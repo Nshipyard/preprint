@@ -1,0 +1,34 @@
+Lean (version 4.32.0, arm64-apple-darwin24.6.0, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Compiled Haar
+Compiled Score
+Compiled Bound
+Compiled Assembly
+Compiled Geometry
+Compiled Certificate
+Compiled Quaternion
+Compiled Build
+Compiled Lattice
+Compiled Free
+Compiled Interacting
+Compiled Window
+Compiled Torus
+Compiled Spin
+Compiled Frame
+Compiled Family
+Compiled Contraction
+Compiled Drift
+Compiled Views
+Compiled Inner
+Compiled Floor
+Compiled Outer
+Compiled Combine
+Compiled Seams
+Compiled Matching
+Compiled Slabs
+Compiled Incidence
+Compiled AllCoupling
+Compiled ComplexCase
+Compiled Checks
+Compiled Mean
+183 theorems passed axiom audit
+Printed the definitions and statements

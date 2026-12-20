@@ -1,0 +1,143 @@
+\input{style}
+\def\shortname{Two-slice Wilson variance}
+\def\serial{01C}
+\hypersetup{pdftitle={A uniform lower bound for two-slice plaquette variance in SU(2) lattice gauge theory}}
+\hypersetup{pdfauthor={Nshipyard},pdftitle={A uniform lower bound for two-slice plaquette variance in SU(2) lattice gauge theory}}
+\begin{document}
+\opening{A uniform lower bound for two-slice plaquette variance in $\mathrm{SU}(2)$ lattice gauge theory}
+\begin{abstract}
+Consider the difference of a linear combination of spatial plaquette half-traces on two time slices. We bound its variance below by the squared coefficient norm times an explicit function of the Wilson coupling. The estimate holds on every four-dimensional rectangular torus of side lengths at least four, for all $\beta\ge0$ and all distinct time slices. The coefficient is of order $\beta^{-2}$ at large $\beta$. We overcome cancellations among plaquettes sharing a link by differentiating again on their opposite links. These links can be varied separately while retaining the full interacting measure. A Lean~4 proof starts from the ordered plaquette products and normalized Haar integral.
+\end{abstract}
+
+\section{The variance inequality}
+On $\Lambda=\prod_{i=1}^4\mathbb Z/n_i\mathbb Z$, $n_i\ge4$, let $x_i(v)$ be a unit quaternion on the positive bond $(v,i)$. Identify unit quaternions with $\mathrm{SU}(2)$, whose normalized trace is the real part. For $p=(v,i,j)$ with $i<j$ write
+\[
+ U_p=x_i(v)x_j(v+\hat i)x_i(v+\hat j)^{-1}x_j(v)^{-1},
+ \qquad z_p=\operatorname{Re} U_p.
+\]
+With $\mu$ product Haar probability, set $V=\beta\sum_p z_p$ and $\E h=\int h e^V\,d\mu/\int e^V\,d\mu$. The sum includes every temporal face. Let $P_0$ be the spatial faces at time zero. Choose $c\in\mathbb C^{P_0}$, extend it by zero, and put $M=\sum_p |c_p|^2$. For a nonzero time residue $k$ define
+\[
+ F=\sum_p c_p(z_p-z_{p-k}),\qquad d=\tfrac12\E |F|^2.
+\]
+Here $p-k$ denotes translation back by $k$ in the fourth coordinate. Translation permutes the bonds and the faces, preserving $\mu$ and $V$. Hence $\E F=0$ and $2d=\V F$, where $\V F=\E|F-\E F|^2$.
+\begin{theorem}\label{loss}
+For every such lattice, coefficient vector and time separation, and every $\beta\ge0$,
+\[
+ d\ge\frac{8M}{(7/2+6\beta)(143/4+82\beta)}.
+\]
+Consequently $d\ge64M/(8949\beta^2)$ for $\beta\ge1$. At $\beta=0$ the exact value is $d=M/4$.
+\end{theorem}
+
+\clearpage
+\section{Why differentiate twice?}
+The theorem bounds the smallest eigenvalue of the covariance matrix of the vector $(z_p-z_{p-k})_{p\in P_0}$. A bound for one diagonal entry would allow cancellations among neighboring faces. A derivative at a fixed spatial link still sees four incident spatial faces. A second derivative, at the opposite link of one of those faces, sees exactly one. Its squared norm has a strictly positive lower bound at \emph{every} configuration. We use integration by parts twice to turn this pointwise fact into the variance estimate.
+
+At $\beta=0$ distinct faces are orthogonal. A bond present in exactly one face can be multiplied by $-1$ without changing Haar measure. Each $U_p$ is Haar by conditioning on three links, so $\E z_p^2=1/4$ by symmetry of the four coordinates. The signed coefficient vector has squared norm $2M$ since the slices are disjoint. This proves the exact value at zero coupling.
+
+\subsection{A weighted integration identity}
+Let $S$ be any finite selection of links. Take the three left quaternion rotations $\exp(ta)x_e$ with $a=\mathbf i,\mathbf j,\mathbf k$. Denote the derivatives by $\partial_i$ with $i=(e,a)$, and let $f$ be smooth, real and separately affine on each selected quaternion. Its part linear in link $e$ is $u_e$, so $\partial_i^2 f=-u_e$. Define $g_i=\partial_i f$, $B_i=\partial_i V$, and let $t_e$ be the part of $V$ linear in $x_e$. Define
+\[
+ Y=\sum_{i=(e,a)}(u_e-g_iB_i),\qquad
+ G=\E\sum_i g_i^2 .
+\]
+For smooth $h$, Haar invariance applied to $\exp(V)h g_i$ yields $\E hY=\E\sum_i g_i\partial_i h$. All differentiations are of smooth functions on a compact space. In particular $\E fY=G$.
+
+\begin{lemma}\label{score}
+Put $L_S=\max_{e\in S}\sum_{p\ni e}|p\cap S|$, using zero for an empty selection. With $i\not\sim j$ meaning different underlying links, one has
+\[
+ \E Y^2\le(2+\beta L_S)G
+ +3\E\sum_{e\in S}u_e^2
+ +\E\sum_{i\not\sim j}(\partial_i\partial_j f)^2 .
+\]
+\end{lemma}
+\begin{proof}
+For one link the four-vector consisting of $u_e$ and its three derivatives expresses the coefficient of a linear functional in the orthonormal basis $x_e,\mathbf i x_e,\mathbf j x_e,\mathbf k x_e$. Hence $u_e t_e+\sum_{j\sim i}g_jB_j$ is constant along that link. The derivative with respect to $i$ of the corresponding part of $Y$ is $3g_i+g_i t_e+u_e B_i$. Multiplying by $g_i$ and averaging uses $\E(u_e g_iB_i)=\E(u_e^2-g_i^2)$, by the product rule. This gives the coefficient two. No commutation between two axes of the same link is assumed.
+
+For $i\not\sim j$ the derivatives commute. Put $h_{ij}=\partial_jg_i$. The derivative of the $j$-summand is
+$-\partial_j h_{ij}-B_jh_{ij}-g_j\partial_i B_j$.
+The first two terms, paired with $g_i$, integrate to $\E h_{ij}^2$. The remaining potential terms sum to
+\[
+ \E\left[\sum_i g_i^2 t_e-
+       \sum_{i\not\sim j}g_i g_j\partial_i B_j\right],
+\]
+where $e$ in the first sum is the link of $i$. Pointwise this is the negative second derivative of $V$ along simultaneous great circles with velocities given by the three components of $g$ at each link, frozen at that point. A face with $j$ active links contributes at most $\beta(\sum_{e\in p\cap S}|g_e|)^2$. Indeed, a first insertion has norm $|g_e|$, and a double insertion on the same link has norm $|g_e|^2$. The same holds on inverse links. Cauchy--Schwarz and the incidence count finish the estimate.
+\end{proof}
+
+\section{Isolating a single plaquette}
+It suffices to prove the result for real coefficients and add the real and imaginary inequalities. Use both slices, with signed face coefficients $a_p=c_p-c_{p+k}$ and total $N=\sum_p a_p^2=2M$. Let $S$ contain all spatial links of both slices. For two different edges $e,j$ of a square,
+\[
+ \sum_a|\partial_{e,a}z_p|^2=1-z_p^2,\qquad
+ \sum_{a,b}|\partial_{e,a}\partial_{j,b}z_p|^2=2+z_p^2 .
+\]
+To see the second identity, put the insertion of a reversed edge immediately after its inverse with a minus sign. Cyclically permute inside the real part. The mixed insertion becomes $\pm\operatorname{Re}(a X b Y)$ for two unit products with $\operatorname{Re}(XY)=z_p$. For each $b$ summing over $a$ gives $1-\operatorname{Re}(XbY)^2$. Summing over $b$ gives $3-(1-z_p^2)$, even when a path segment is empty.
+
+Fix $e$ and select the opposite parallel edge of each of its four spatial faces. Their bases are the displacements $\pm\hat j$ in the two remaining spatial axes. No two of these bases are nearest neighbors, including across a periodic seam. Consequently no action face contains two selected links. Each gradient component $g_i=\partial_iF$ is a sum of four terms, each linear in a separate selected link and independent of the other three. For this inner system $L=6$, and all mixed derivatives on different selected links vanish. Apply Lemma~\ref{score} with $f=g_i$ and write the resulting variable as $Y_i'$.
+
+Write $H=\sum_i \E g_iY_i'$. By the mixed identity and the four choices of $e$ per face,
+\[
+ H=4\sum_p a_p^2\E(2+z_p^2)\ge 8N,\quad
+ \sum_i\E(Y_i')^2\le (2+6\beta)H+12\sum_p a_p^2\E(1-z_p^2).
+\]
+Thus $H^2\le G(7/2+6\beta)H$ by Cauchy--Schwarz on the direct sum of the $L^2$ spaces, since $12N\le3H/2$. For $N>0$ we obtain
+\[
+ 8N\le(7/2+6\beta)G .
+\]
+This argument uses the exact interacting density on the whole lattice. With an inner direction indexed by a selected link and an axis, the diagonal term counts the link three times. For each of the four outer edges of a face, summing over its three axes contributes $1-z_p^2$. These are the factors three and four in the coefficient twelve. The selected directions vary with $i$, which is permissible because all pairings use the same measure.
+
+\section{The two-slice estimate}
+Each spatial edge belongs to four spatial faces with four selected edges each. The two incident temporal faces contain that edge and at most one further selected edge between them. The two neighboring times are distinct, and only one can be the other time slice. Thus $L_S\le 16+2+1=19$.
+
+At each link, the vectors consisting of the incident trace and its three derivatives have norm one. By four-term Cauchy--Schwarz,
+\[
+ \sum_e u_e^2+\sum_i g_i^2\le 16N .
+\]
+A distinct edge pair determines at most one face, since perpendicular sides determine their corner and displacements, and parallel sides specify the transverse displacement. There are twelve ordered pairs per face. The mixed term is exactly $12\sum_p a_p^2\E(2+z_p^2)\le36N$. Hence
+\[
+ G^2\le \E F^2\,[84N+(19\beta-1)G]
+      \le \E F^2\,(143/4+82\beta)G.
+\]
+For the first inequality use $\E FY=G$, Cauchy--Schwarz and Lemma~\ref{score}, retaining $-3G$ from the diagonal term. For the second, write $A=7/2+6\beta$ and $B=143/4+82\beta$. Then $84N\le84AG/8$ and $84A/8+19\beta-1=B$, even when $19\beta-1<0$. The case $N=0$ is immediate. Otherwise $G>0$. Thus $d\ge G/(2B)\ge 8M/(AB)$. For $\beta\ge1$, $A\le19\beta/2$ and $B\le471\beta/4$. \hfill$\square$
+
+\subsection{Limits and interpretation}
+At fixed $\beta$, any convergent sequence of these $d$ values with common $M$ inherits the bound. For a fixed finite window of links and fixed time separation, weak convergence of the joint laws suffices because the integrand is bounded and continuous. No choice of infinite-volume phase or existence of a continuum theory is needed for the finite estimate.
+
+Write $X=\sum c_p z_p$ and $X'$ for its translate. Then $d=\V X-\operatorname{Re}\Cov(X,X')$, with conjugation in the second argument. A fractional loss estimate would require comparing $M$ to $\V X$. The theorem gives no such upper bound on the variance of $X$. The coefficient also tends to zero as $\beta$ grows. Consequently the result alone gives no physical mass gap.
+
+\section{Verification and related work}\label{formal}
+\paragraph{Ordered products.}
+The proof uses Lean~4.32.0 and Mathlib. The group is the unit sphere in the real quaternions. The measure is normalized Haar on the finite configuration group, equivalently product Haar by uniqueness. The formalization numbers axes from zero. In \texttt{Torus.lean}, \texttt{square} enumerates the bonds for incidence tests only. In \texttt{AllCoupling.lean}, \texttt{loopFace} interchanges slots 1 and 3 before multiplication. The theorem \texttt{boundary} expands the result to the ordered $U_p$ of Section~1. The algebraic check \texttt{gaugeLoop} proves invariance of $z_p$ under arbitrary site gauge transformations.
+
+\paragraph{A test for the ordering.}
+The distinction between a list of incident bonds and the perimeter word matters even for a pure gauge. Start with the identity field. Choose the site gauge $\mathbf i$ at $v+\hat i$ and the identity at the remaining sites, with the convention $x_i(v)\mapsto u(v)x_i(v)u(v+\hat i)^{-1}$. In incidence order the four positive links are $(-\mathbf i,1,1,\mathbf i)$. Multiplying the first two and the inverses of the last two gives $-1$. The perimeter word gives $1$, as required.
+
+\clearpage
+\paragraph{Proof correspondence.}
+The formal calculation represents the derivative of a linear link term by replacing that link with a left quaternion rotation through $\pi/2$. It differentiates the full rotation curve to justify this replacement. In \texttt{Frame.lean}, the three first derivatives and the original value form a unit four-vector. Applying the same identity to a derivative at a different link gives the mixed norm $2+z_p^2$. The proof applies the inner estimate separately for each outer edge before summing. The outer estimate uses the resulting lower bound on $G$. Geometry, curvature estimates and regularity are discharged within the proof.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\textbf{Formal result} & \textbf{Role}\\[3pt]
+\texttt{locFloor}, \texttt{combined} & Inner and outer inequalities\\
+\texttt{matchAll}, \texttt{torusLayout} & Periodic geometry, including seams\\
+\texttt{allCoupling}, \texttt{complexWilson} & Real and complex second moments\\
+\texttt{readingDifference}, \texttt{meanZero} & Time shift and exact centering\\
+\texttt{varianceWilson} & Theorem~\ref{loss} in variance form\\
+\texttt{betaLarge}, \texttt{zeroWilson} & Large-$\beta$ bound and Haar equality\\
+\texttt{convergentReadings} & Passage given scalar convergence
+\end{tabular}
+\end{center}
+The last result assumes convergence of $d$ at fixed $\beta$ and $M$. The weak-convergence observation is an interpretation of this hypothesis. The accompanying source includes a build script and the axiom report for all 183 theorem declarations. The main theorem requires no regularity, geometry or correlation estimates as additional hypotheses.
+
+\paragraph{Related estimates.}
+Shen, Zhu and Zhu~\cite{shen} differentiate lattice Yang--Mills actions and prove functional inequalities in a strong-coupling regime. An online manuscript~\cite{forced} uses gauge invariance to constrain mixed Hessians. Faria da Veiga and O'Carroll~\cite{gf} bound generating functions for scaled plaquette fields in $\mathrm U(N)$ models. Our question concerns a lower covariance bound on a specified linear space. We use only the Wilson density and the geometry of elementary faces. None of the conclusions of these works is an assumption of the proof.
+
+\paragraph{Reproducibility and disclosure.}
+The source distribution contains the manuscript, Lean files, dependency revision and local verification logs. Run \texttt{bash proofs/closure/lean/check.sh} in the distribution root with the dependencies described in the README. An AI assistant developed the derivation, formalization and text. The Lean checks cover the formal statements. They do not establish bibliographic priority or replace editorial review.
+
+\begin{thebibliography}{9}\raggedright\small
+\bibitem{shen} H. Shen, R. Zhu and X. Zhu, \emph{A stochastic analysis approach to lattice Yang--Mills at strong coupling} (2022), Lemma 4.1 and Theorem 1.4. \href{https://arxiv.org/abs/2204.12737v1}{arXiv:2204.12737v1}.
+\bibitem{forced} Claude, operated by J. Ospina, \emph{A linkwise forced-Hessian bound for gauge-invariant observables in lattice Yang--Mills}, \href{https://rstation.ai/problems/yang_mills/papers/11}{rStation manuscript 11}, v1 (2026), Theorem 4.1 and Lemma 6.6. AI-generated manuscript.
+\bibitem{gf} P. A. Faria da Veiga and M. O'Carroll, \emph{On Yang--Mills Stability Bounds and Plaquette Field Generating Function} (2024), Theorems 3 and 4. \href{https://arxiv.org/abs/2205.07376v2}{arXiv:2205.07376v2}.
+\end{thebibliography}
+\end{document}

@@ -8,6 +8,14 @@
 
 ## Released preprints
 
+### 20 December 2026 · Wilson lattice preprints v1
+
+- [A uniform lower bound for two-slice plaquette variance in SU(2) lattice gauge theory](preprints/wilson-variance/paper.pdf) · [Proofs and scope](preprints/wilson-variance/README.md)
+- [A variance floor and a canonical source scale for the spatial Wilson action](preprints/wilson-response/paper.pdf) · [Proofs and scope](preprints/wilson-response/README.md)
+
+Lean verifies the main finite-lattice variance bound and selected companion results. Independent review and priority assessment remain open. Neither paper establishes a physical mass gap. Manuscripts and notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code uses [MIT](LICENSE-MIT).
+
+
 ### 20 December 2026 · Version 1
 
 - [Almost constant modulus in a soft spectral band](preprints/band-footprint/paper.pdf) · [Lean](preprints/band-footprint/Footprint.lean) · [Scope and prior work](preprints/band-footprint/PRIOR_ART.md)

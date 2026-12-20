@@ -1,0 +1,25 @@
+import Response
+#print axioms Slice.Lattice.expandV
+#print axioms Slice.Lattice.discard
+#print axioms Slice.Lattice.complexUpper
+#print axioms Slice.Lattice.haarUpper
+#print axioms Slice.Lattice.flipV
+#print axioms Slice.Lattice.expandSum
+#print axioms Slice.Lattice.subPair
+#print axioms Slice.Lattice.mirrorPair
+#print axioms Slice.Lattice.flatten
+#print axioms Slice.Lattice.copyCost
+#print axioms Slice.Lattice.liftLayers
+#print axioms Slice.Lattice.threeCost
+#print axioms Slice.Lattice.seedGood
+#print axioms Slice.Lattice.extendGood
+#print axioms Slice.Lattice.upperFromConstants
+#print axioms Slice.Lattice.realTest
+#print axioms Slice.Lattice.necessary
+#print axioms Slice.Lattice.equivalent
+#print axioms Slice.Lattice.breakUpper
+#print axioms Slice.Lattice.shiftLaw
+#print axioms Slice.Lattice.sameCost
+#print axioms Slice.Lattice.varianceSum
+#print axioms Slice.Lattice.responseCost
+#print axioms Slice.Lattice.responseNecessary

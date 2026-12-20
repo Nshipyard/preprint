@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+source env.sh
+lean -j2 -DwarningAsError=true -o "$1.olean" "$1.lean" > "../logs/$1.log" 2>&1 || { tail -65 "../logs/$1.log"; exit 1; }
+tail -3 "../logs/$1.log"

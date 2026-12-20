@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+type: article
+authors:
+  - name: Nshipyard
+title: "A uniform lower bound for two-slice plaquette variance in SU(2) lattice gauge theory"
+version: "1"
+date-released: 2026-12-20
+url: "https://github.com/Nshipyard/preprint/tree/main/preprints/wilson-variance"
+license: CC-BY-4.0

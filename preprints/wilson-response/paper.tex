@@ -1,0 +1,73 @@
+\input{style}
+\def\shortname{Spatial Wilson response}
+\def\serial{01D}
+\hypersetup{pdfauthor={Nshipyard},pdftitle={A variance floor and a canonical source scale for the spatial Wilson action}}
+\begin{document}
+\opening{A variance floor and a canonical source scale for the spatial Wilson action}
+\begin{abstract}
+On a finite periodic $\mathrm{SU}(2)$ lattice, a single layer of link derivatives gives a lower bound for the variance of an observable summed over all times. The resulting partition-function ratio crosses each level above one exactly once on the positive axis. We show that this crossing minimizes the full cost of a proposed susceptibility test. Whether the minimum tends to zero at deconfinement remains open.
+\end{abstract}
+
+\section{A single layer controls the time sum}
+We use the conventions and weighted integration identity of the companion two-slice paper~\cite{base}. Write $z_p$ for the half-trace of the ordered plaquette product. The probability law has density proportional to $\exp(\beta\sum_p z_p)$ with respect to product Haar probability on the links. All four periods are at least four and $\beta\ge0$. Consider a real linear combination $X=\sum_{p\in P_0}c_p z_p$ of spatial faces at time zero, with $M=\sum c_p^2$. Define
+\[
+ D=(7/2+6\beta)(143/4+82\beta).
+\]
+\begin{theorem}
+For every continuous real observable $H$ invariant under arbitrary independent left rotations of the spatial links at time zero,
+\[
+                 D\,\V(X+H)\ge 8 M .
+\]
+In particular, $H$ may be the sum of the other time translates of $X$.
+\end{theorem}
+\begin{proof}
+Use the spatial links of time zero as the active set and form the score $S$ of $X$ as in~\cite{base}, Section~2. Put $G=\E\sum_i(\partial_i X)^2$. The opposite-edge calculation in Section~3 is local to this layer. Every face of the observable has four active edges, and each inner selection meets each action face at most once. Hence $8M\le(7/2+6\beta)G$. The outer incidence bound is at most $4\cdot4+2=18$, so the earlier bound $19$ remains valid. The diagonal and mixed estimates of Section~4 give
+\[
+ \E S^2\le84M+(19\beta-1)G\le(143/4+82\beta)G.
+\]
+Put $A=X+H-\E(X+H)$. Along the selected flows, $\partial_i A=\partial_i X$ exactly. Thus $\E AS=G$ by weighted integration by parts, even for continuous $H$ with no transverse differentiability. Cauchy--Schwarz yields the claim for $M>0$ after division by $G$. The zero case is immediate.
+\end{proof}
+\clearpage
+\section{The canonical threshold}
+Now let the spatial periods equal $L$, let $T$ denote the temporal period, and set $V=TL^3$. Let $Y$ sum all spatial half-traces over all times and $\chi=\V(Y)/V$. For $X$ the time-zero part of $Y$, $M=3L^3$. For agreement with the formal lower bound we retain only $M\ge L^3$. Hence
+\[
+                 \chi\ge 8/(TD).
+\]
+Let $Z(h)$ be the partition function obtained by adding $hY$ to the log weight, $R(h)=Z(h)Z(-h)/Z(0)^2$, and $m(h)=\E\exp(h(Y-\E Y))$. Then $R(h)=m(h)m(-h)$, with both factors at least one by Jensen. The inequality $x^2\le4(e^x+e^{-x}-2)$ follows by squaring $e^{|x|/2}\ge1+|x|/2$ and using $e^{-|x|}\ge1-|x|$. Consequently
+\[
+  \frac{2L^3h^2}{D}\le\frac{h^2\V(Y)}4
+  \le m(h)+m(-h)-2\le R(h)-1 .
+\]
+\begin{theorem}
+For every $d>0$ there is a unique $r_L>0$ with $R(r_L)=(1+d)^2$. It minimizes $Vh^2R(2h)$ among all real $h$ satisfying $R(h)\ge(1+d)^2$.
+\end{theorem}
+\begin{proof}
+The preceding bound and continuity ensure existence. Convexity gives $m(th)-1\le t(m(h)-1)$ for $0\le t\le1$. Applying this also at $-h$ and multiplying shows $R(th)-1\le t(R(h)-1)$. Since $R(h)>1$ for $h\ne0$, the product is strictly increasing for positive $h$. Evenness and monotonicity prove the minimum claim.
+\end{proof}
+At fixed $T,\beta$, Criterion A asks for a fixed $d>0$ and shifts $h_L$ with the stated excess eventually and $Vh_L^2R(2h_L)\to0$. It therefore holds exactly when
+\[
+                  V r_L^2R(2r_L)\longrightarrow0
+                  \quad\text{for some fixed }d>0 .
+\]
+The finite estimate $Vr_L^2\le TD((1+d)^2-1)/2$ only bounds the first factor. The missing input is a rate that absorbs the doubled response. In particular, an order-one bound on $Vr_L^2$ does not establish Criterion A.
+\clearpage
+\section{What the critical estimate would imply}
+Writing $A=Y-\E Y$, use $e^x-1\le xe^x$ and Cauchy--Schwarz to obtain
+\[
+ (m(h)-1)^2\le h^2\V(Y)\,[m(2h)-m(h)^2].
+\]
+At least one sign at $r_L$ gives $m(\pm r_L)\ge1+d$. Thus $d^2\le Vr_L^2R(2r_L)\chi$. Criterion A implies divergence of $\chi$. In the reverse direction, $Vr_L^2\chi\le4((1+d)^2-1)$, so $\chi\to\infty$ together with $R(2r_L)=o(\chi)$ suffices. At $\beta=0$, Haar orthogonality gives $\chi=3/4$, ruling out Criterion A. At the critical coupling neither direction has been settled.
+
+\paragraph{A control for the converse.}
+Consider independent random variables $S=\pm1$ with equal probabilities and $B$ Bernoulli with parameter $p=e^{-n}$. Take $V=n^8$ and $Y=n^5S+n^8B$. This auxiliary law is outside lattice gauge theory. Its susceptibility is $n^2+n^8p(1-p)\to\infty$, yet
+\[
+ R(h)=\cosh^2(n^5h)\,[1+2p(1-p)(\cosh(n^8h)-1)].
+\]
+At $h=3/(4n^7)$ the product tends to one. Hence every fixed positive excess eventually requires $|h|>3/(4n^7)$. At twice that threshold the bracket grows at least as a constant times $e^{n/2}$. The cost is bounded below by a positive constant times $n^{-6}e^{n/2}$ and diverges. Removing $B$ preserves the leading susceptibility and yields a vanishing cost at shifts of order $n^{-5}$. This isolates the additional tail information needed by the test.
+
+\paragraph{Verification scope.}
+The accompanying Lean development proves the exterior score estimate, the repeated-observable bound, the weaker one-orientation mass count, the crossing theorem, the exact cost reduction and the zero-coupling exclusion. The auxiliary example and the sharper counts in the text are paper calculations. The code indexes sizes starting at four. These results are finite-volume or conditional statements for arbitrary baseline coupling. No critical scaling law is imported. AI assisted with research, formalization and drafting.
+\begin{thebibliography}{1}\small
+\bibitem{base} Nshipyard, \emph{A uniform lower bound for two-slice plaquette variance in $\mathrm{SU}(2)$ lattice gauge theory}, companion preprint 01C, v1 (2026), Sections 2--4, with Lean sources.
+\end{thebibliography}
+\end{document}

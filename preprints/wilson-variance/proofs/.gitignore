@@ -1,0 +1,5 @@
+*/lean/*.olean
+*/logs/*.log
+!*/logs/full.log
+!*/logs/axioms.log
+!closure/logs/statements.log
