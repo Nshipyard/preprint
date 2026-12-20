@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version you used."
+type: article
+authors:
+  - name: Nshipyard
+title: "Almost constant modulus in a soft spectral band"
+version: "1"
+date-released: 2026-12-20
+url: "https://github.com/Nshipyard/preprint/tree/main/preprints/band-footprint"

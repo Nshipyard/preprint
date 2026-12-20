@@ -1,5 +1,13 @@
 # Preprint history
 
+## December 20, 2026
+
+Released three version 1 preprints with partial Lean formalizations, AI disclosures and prior-work comparisons. Independent review and historical priority remain open.
+
+- [Almost constant modulus in a soft spectral band](preprints/band-footprint/paper.pdf) · [Lean](preprints/band-footprint/Footprint.lean) · [Scope and prior work](preprints/band-footprint/PRIOR_ART.md)
+- [Orientation grouping in a stationary patch comparison](preprints/patch-comparison/paper.pdf) · [Lean](preprints/patch-comparison/Patch.lean) · [Scope and prior work](preprints/patch-comparison/PRIOR_ART.md)
+- [Loss of information on sparse networks of thin Wilson paths](preprints/thin-paths/paper.pdf) · [Lean](preprints/thin-paths/Strip.lean) · [Scope and prior work](preprints/thin-paths/PRIOR_ART.md)
+
 ## Repository policy
 
 Added the [preprint disclaimer and publication policy](PUBLICATION_POLICY.md). No manuscript or verification archive changed.

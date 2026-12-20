@@ -8,6 +8,16 @@
 
 ## Released preprints
 
+### 20 December 2026 · Version 1
+
+- [Almost constant modulus in a soft spectral band](preprints/band-footprint/paper.pdf) · [Lean](preprints/band-footprint/Footprint.lean) · [Scope and prior work](preprints/band-footprint/PRIOR_ART.md)
+- [Orientation grouping in a stationary patch comparison](preprints/patch-comparison/paper.pdf) · [Lean](preprints/patch-comparison/Patch.lean) · [Scope and prior work](preprints/patch-comparison/PRIOR_ART.md)
+- [Loss of information on sparse networks of thin Wilson paths](preprints/thin-paths/paper.pdf) · [Lean](preprints/thin-paths/Strip.lean) · [Scope and prior work](preprints/thin-paths/PRIOR_ART.md)
+
+Lean checks selected scalar steps. Independent review is pending. Each manuscript and its notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the original Lean files use [MIT](LICENSE-MIT).
+
+### 17 December 2026
+
 [Sharp Spectral Detection Bounds Under Deterministic Measurement Errors](preprints/spectral-detection/paper.pdf) · v0.5
 
 Published 17 December 2026 · [DOI 10.5281/zenodo.25335276](https://doi.org/10.5281/zenodo.25335276)
