@@ -8,6 +8,12 @@
 
 ## Released preprints
 
+### 28 December 2026 · One-box verification supplement 1.1
+
+[Lean verification and limits](preprints/one-box/verification/README.md) · [Unchanged manuscript v1](preprints/one-box/paper.pdf)
+
+Lean checks the conditional four-dimensional spectral transfer and a separate Wilson transfer map on continuous real functions. The operator-to-trace identification and the continuum starting estimate remain outside the verification. Independent review is pending.
+
 ### 28 December 2026 · One-box transfer v1
 
 [A one-box criterion for spectral gaps on periodic lattices](preprints/one-box/paper.pdf) · [Reproduction and Lean scope](preprints/one-box/README.md) · [Review and changes](preprints/one-box/REVIEW.md)

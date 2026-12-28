@@ -4,6 +4,12 @@
 
 For a symmetric periodic partition function with positive trace-class transfer operators, small excited weight on one box implies a spectral gap uniform along spatial doublings. In four dimensions the sufficient threshold is 0.0099. The result is conditional. No uniform starting estimate for continuum Yang–Mills is known from this work.
 
+## Verification supplement 1.1
+
+[Lean sources, theorem scope and replay](verification/README.md) · [Axiom report](verification/axioms.log)
+
+Lean now checks the four-dimensional transfer from summable spectra and axis symmetry under the one-box hypothesis. It also checks a symmetric positive Wilson transfer map on continuous real functions. Identifying its Hilbert-space trace powers with the periodic partition functions remains outside Lean.
+
 ## Reproduction
 
 Run these commands in this directory. Python 3.9 or newer needs only the standard library. Tectonic 0.17.0 builds the manuscript from the local source and style.
@@ -38,6 +44,6 @@ Each declaration below reports only propext, Classical.choice and Quot.sound.
 | [OneBox](lean/OneBox.lean) | double bounds a finite sum of squares, growth gives the old width bound, contract iterates a quadratic inequality, gap takes logarithms | Nonnegative finite weights, scalar exchange identities and bounds, smallness and the recurrence, exponential comparison |
 | [Sharp](lean/Sharp.lean) | widen proves an older width comparison, excited compares two finite sums, reach proves eventual crossing | Exchange and ordering assumptions, termwise spectral domination, geometric decrease respectively |
 
-Lean does not establish the Wilson construction, the trace-class argument, the full theorem, the new rational comparison or the starting condition. AI assisted with the research, drafting, formalization and checks. Independent human review and priority assessment remain pending.
+These eight earlier declarations alone do not establish the Wilson construction, the trace-class argument, the full theorem, the revised rational comparison or the starting condition. See the supplement above for the additional checks. AI assisted with the research, drafting, formalization and checks. Independent human review and priority assessment remain pending.
 
 Manuscript and notes © 2026 Nshipyard under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code under [MIT](../../LICENSE-MIT). Third-party tools retain their own licenses.
