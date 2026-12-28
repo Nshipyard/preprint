@@ -8,6 +8,12 @@
 
 ## Released preprints
 
+### 28 December 2026 · One-box transfer v1
+
+[A one-box criterion for spectral gaps on periodic lattices](preprints/one-box/paper.pdf) · [Reproduction and Lean scope](preprints/one-box/README.md) · [Review and changes](preprints/one-box/REVIEW.md)
+
+Small excited weight on one periodic box implies a uniform transfer-matrix gap along spatial doublings. The four-dimensional starting bound remains open for continuum Yang–Mills. Independent review is pending. Manuscript and notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code uses [MIT](LICENSE-MIT).
+
 ### 20 December 2026 · Lattice observations and noise v1
 
 - [A nine-position contrast test from short SU(2) loop traces](preprints/nine-positions/paper.pdf) · [Lean and scope](preprints/nine-positions/README.md) · [Prior work](preprints/nine-positions/PRIOR_ART.md)

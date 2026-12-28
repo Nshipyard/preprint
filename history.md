@@ -1,5 +1,15 @@
 # Preprint history
 
+## December 28, 2026
+
+### 28 December 2026 · One-box transfer v1
+
+[A one-box criterion for spectral gaps on periodic lattices](preprints/one-box/paper.pdf) · [Reproduction and Lean scope](preprints/one-box/README.md) · [Review and changes](preprints/one-box/REVIEW.md)
+
+Small excited weight on one periodic box implies a uniform transfer-matrix gap along spatial doublings. The four-dimensional starting bound remains open for continuum Yang–Mills. Independent review is pending. Manuscript and notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code uses [MIT](LICENSE-MIT).
+
+This revision replaces a numerical monotonicity check with exact bounds and limits the conclusion to the finite-volume theorem. See the [earlier public draft](https://github.com/richardsondx/yang-mills-one-box/tree/d70435bc03cbb1596233671c12d33f007a018700).
+
 ## December 20, 2026
 
 ### 20 December 2026 · Lattice observations and noise v1

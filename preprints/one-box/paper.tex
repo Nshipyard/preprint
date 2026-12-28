@@ -1,0 +1,103 @@
+\input{style}
+\def\shortname{One-box transfer}
+\def\serial{One-box criterion}
+\hypersetup{pdfauthor={Nshipyard},pdftitle={A one-box criterion for spectral gaps on periodic lattices}}
+\begin{document}
+\opening{A one-box criterion for spectral gaps\\on periodic lattices}
+\begin{abstract}
+A small excited weight on one periodic box implies a uniform transfer-matrix gap along spatial doublings. The proof compares two traces after interchanging axes. In four dimensions it suffices that the negative logarithm of the largest normalized thermal weight be at most $0.0099$. The estimate applies conditionally to Wilson theory. Establishing the starting bound at a fixed physical scale along continuum refinement remains open.
+\end{abstract}
+\section{Statement}
+Fix $d\in\{2,3,4\}$ and a single set of couplings. Assume the partition function $Z$ on positive integer periods is invariant under permutations. For each vector $w$ of $d-1$ spatial periods suppose
+\[
+ Z(w,t)=\tr T_w^t,\qquad t=1,2,\ldots
+\]
+for a nonzero positive semidefinite self-adjoint trace-class operator. Write its eigenvalues in decreasing order with multiplicity, beginning at $\lambda_0>0$. Use lattice units and natural logarithms. Set
+\[
+ X(w,t)=\log Z(w,t)-t\log\lambda_0(w),\qquad
+ U(a)=X((2a,\ldots,2a),a).
+\]
+Thus $e^X-1$ sums $(\lambda_i/\lambda_0)^t$ after deleting exactly one top state. Another top state would force $X\ge\log 2$.
+\begin{theorem}
+Let $B_2=0.086$, $B_3=0.030$, $B_4=0.0099$. If $U(L)\le B_d$ for a positive integer $L$, then for every $k\ge0$ the box of spatial periods $2^{k+1}L$ has
+\[
+ g_k=-\log(\lambda_1/\lambda_0)\ \ge\ \frac{\log(20/19)}{L}.
+\]
+An absent or zero second eigenvalue means infinite gap.
+\end{theorem}
+One sufficient test uses only partition functions. With $p_i=\lambda_i^L/Z(w,L)$ at the initial widths,
+\[
+ \frac{Z(w,2L)}{Z(w,L)^2}=\sum_i p_i^2\le p_0=e^{-U(L)}.
+\]
+It suffices that the ratio be at least $e^{-B_d}$. The reverse implication need not hold.
+
+\newpage
+\section{Proof by axis exchange}
+Hold the spectator periods fixed. Write $X(v,t)$ for a single varying width $v$ and time $t$, with the analogous convention for $Z$. Put
+\[
+ x=X(2a,a),\quad y=X(4a,a),\quad z=X(4a,2a),\quad
+ F(u)=\log(1+(e^u-1)^2).
+\]
+Time doubling gives $z\le y$ and $z\le F(y)$ by monotonicity and the sum-of-squares bound on the excited terms. Exchange the axes. Squaring the full trace at time $2a$ gives $Z(4a,a)=Z(a,4a)\le Z(2a,a)^2$. Keeping one top state gives $Z(4a,2a)=Z(2a,4a)\ge\lambda_0(2a)^{4a}$. Hence
+\[
+ y\le 2y-z=\log\frac{Z(4a,a)^2}{Z(4a,2a)}\le4x,\qquad
+ H(y):=2y-F(y)\le4x .
+\]
+All sums converge by trace class. No vacuum uniqueness is assumed.
+
+\paragraph{Rational bounds.}
+Use the row for dimension $d$, with each entry divided by $10\,000$. The first entry gives $B_d$. Each following entry controls one successive spatial doubling at fixed time.
+\[
+\begin{array}{c|rrrr}
+ d&10^4 B_d&\text{first}&\text{second}&\text{third}\\ \hline
+ 2&860&2070&&\\
+ 3&300&630&1410&\\
+ 4&99&201&412&870
+\end{array}
+\]
+For consecutive scaled entries $b,c$, write $D(c)=c/(1-c)$ and $q=19/20$. Direct substitution gives
+\[
+ 4b<1/2,\quad c<1/2,\quad 4b\le2c-D(c)^2.
+\]
+At the last entry $c_*$, $D(c_*)^2\le qB_d$ (the three squares are $42849/628849$, $19881/737881$ and $7569/833569$).
+For $0\le s\le1$ we have $e^{sc}-1\le sD(c)$ by the geometric series. Thus $F(sc)\le s^2D(c)^2$. If $x\le sb$, then $y\le4sb<1/2$ and
+\[
+ H(y)\le4sb\le 2sc-s^2D(c)^2\le H(sc).
+\]
+Since $H'(u)=2(2-e^u)/(1+(e^u-1)^2)>0$ on $[0,1/2]$, this gives $y\le sc$. Applying the comparison in every spatial direction with $s=U(a)/B_d\le1$ and then doubling time yields $U(2a)\le qB_ds^2$.
+
+\paragraph{Iteration.}
+Put $s_k=U(2^kL)/B_d$. Induction gives $qs_k\le q^{2^k}$, so every step is admissible. For a positive second eigenvalue,
+\[
+ e^{-2^k Lg_k}\le e^{B_ds_k}-1\le 2B_ds_k\le qs_k\le q^{2^k}.
+\]
+Taking logarithms proves the theorem. \hfill$\square$
+
+\newpage
+\section{Wilson specialization and limits}
+For a compact Lie group $G$ with finite-dimensional unitary representation $\rho$ of dimension $m$, take the isotropic Wilson weight
+$f(g)=\exp(\beta\,\mathrm{Re}\,\tr\rho(g)/m)$ per plaquette with $\beta\ge0$ and normalized Haar measures. Count each positive coordinate plane once per base site, including repeated links on short periods. Invariance under inversion and conjugation gives axis symmetry.
+
+On a spatial slice with directed positive links $E$ and sites $V$, use
+$\mathcal H=L^2(G^E)^{G^V}$, the subspace invariant under site gauge transformations. It includes winding observables and has no external charges. Let $S$ multiply by the product of spatial plaquette weights. Let $K$ have kernel $\prod_{e\in E}f(U_e U_e'^{-1})$ before projection. Its positivity follows by expanding $f$ in powers of the normalized character of $\rho\oplus\bar\rho$. Each power is the normalized character of a tensor power. For a unitary representation $D$ of dimension $n$, the kernel
+\[
+ n^{-1}\tr(D(g)D(h)^*)=n^{-1}\sum_{i,j}D_{ij}(g)\overline{D_{ij}(h)}
+\]
+is positive of trace one. The exponential coefficients sum to $e^\beta$, so the expansion converges in trace norm as well as uniformly. Finite products preserve these properties.
+
+Let $P$ average over site transformations. Both $K$ and $S$ commute with $P$. The transfer operator $S^{1/2}PKP S^{1/2}$ restricted to $\mathcal H$ is positive and trace class. In $KP$ each primed link is replaced by $h_x U'_{xy}h_y^{-1}$. Its factor is the temporal plaquette weight of $U_{xy}h_y(U'_{xy})^{-1}h_x^{-1}$. Thus each Haar integral over $h$ supplies exactly one layer of temporal links. Closing the product in a trace joins the two half weights on every slice and gives the periodic integral, strictly positive. The diagonal trace formula follows first for the finite character sums and then by the two convergences above. This argument only needs nonnegative spectrum. See also L\"uscher~\cite{l}.
+
+\paragraph{Scope.}
+At spacing $\epsilon$ the physical bound is $\log(20/19)/(\epsilon L)$. A uniform upper bound on $\epsilon L$ and the starting test at each spacing would give a uniform physical estimate on these boxes. Neither that test nor passage to a continuum theory is proved here. In particular the theorem makes no claim about finite-temperature correlations at arbitrary aspect ratios.
+
+\paragraph{Related work.}
+The tensor renormalization results~\cite{k,e,r} control high-temperature flows. The directional doubling in~\cite{r} motivates comparison, but its input bounds tensor components. Here the hypothesis concerns a trace on one torus. We use no tensor convergence theorem and make no priority claim.
+
+\begin{thebibliography}{9}\small
+\bibitem{l} M. L\"uscher, \href{https://doi.org/10.1007/BF01614090}{Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories}, Commun. Math. Phys. 54 (1977), 283--292.
+\bibitem{k} T. Kennedy and S. Rychkov, \href{https://arxiv.org/abs/2107.11464}{Tensor RG approach to high-temperature fixed point}.
+\bibitem{e} N. Ebel, \href{https://arxiv.org/abs/2401.04229}{3D Tensor Renormalisation Group at High Temperatures}.
+\bibitem{r} N. Ebel, T. Kennedy and S. Rychkov, \href{https://arxiv.org/abs/2506.03247}{Tensor Renormalization Group Meets Computer Assistance}.
+\end{thebibliography}
+\noindent{\small AI assisted with the argument, checks and writing. The accompanying notes specify the scope of Lean verification.}
+\end{document}
