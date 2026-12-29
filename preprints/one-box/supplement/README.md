@@ -1,10 +1,10 @@
 # Counting states on one Wilson box
 
-[Zenodo v1.2 · DOI 10.5281/zenodo.25764800](https://doi.org/10.5281/zenodo.25764800) · [Citation](../CITATION.cff) · [Pre-deposit audit](../AUDIT.md)
+[Zenodo v1.3 · DOI 10.5281/zenodo.25766825](https://doi.org/10.5281/zenodo.25766825) · [Citation](../CITATION.cff) · [v1.2 AI review](../AUDIT.md)
 
-[Supplement 1.2 PDF](supplement.pdf) · [Source](supplement.tex) · [One-box paper](../paper.pdf) · [Lean replay](replay.log) · [Verification 1.1](../verification/)
+[Supplement 1.3 PDF](supplement.pdf) · [Source](supplement.tex) · [One-box paper](../paper.pdf) · [Lean replay](replay.log) · [Verification 1.1](../verification/)
 
-**Partial result toward the Yang–Mills mass gap.** The conditional theorem propagates a thermal bound along spatial doublings. The missing estimate is a uniform upper bound of 0.0099 on twice the log partition function at period L minus the log partition function at period 2L, on the same spatial box of width 2L at the inherited coupling. This sufficient condition counts all states with multiplicity. The physical gap remains open.
+**Conditional finite-volume criterion.** See the [prior results for each argument](../COMPARISONS.md). The conditional theorem propagates a thermal bound along spatial doublings. The missing estimate is a uniform upper bound of 0.0099 on twice the log partition function at period L minus the log partition function at period 2L, on the same spatial box of width 2L at the inherited coupling. This sufficient condition counts all states with multiplicity. The physical gap remains open.
 
 | Argument | What was checked | Remaining scope |
 |---|---|---|
@@ -13,7 +13,7 @@
 | Tick identity, p. 3 | [Tick.lean](Tick.lean) proves the telescope from the reflected norms and inner products, its scaled implication and four supporting lemmas. | The operator realization is analytical. No positive uniform scaled loss follows. |
 | Weak coupling, p. 3 | The open SU(2) square has limiting eigenvalue ratio 17 − 12√2 by the analytical kernel calculation. | The square has four links. No fixed-physical-width limit follows. |
 
-Page 4 tests degeneracy, multiplicity and a missed excitation. The original [review](../REVIEW.md) applies to v1. AI assisted with derivation, writing and proof checks. Independent specialist review and novelty assessment are pending.
+Page 4 tests degeneracy, multiplicity and a missed excitation. The original [review](../REVIEW.md) applies to v1. AI assisted with derivation, writing and proof checks. Page 5 compares the derivations with earlier work. Independent specialist review is pending.
 
 ## Reproduce
 

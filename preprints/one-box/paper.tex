@@ -1,11 +1,11 @@
 \input{style}
 \def\shortname{One-box transfer}
 \def\serial{One-box criterion}
-\hypersetup{pdfauthor={Nshipyard},pdftitle={A one-box criterion for spectral gaps on periodic lattices}}
+\hypersetup{pdfauthor={Nshipyard},pdftitle={A Lean Formalization and Alternative Proof of a One-Box Spectral Gap Criterion for Periodic Lattices}}
 \begin{document}
-\opening{A one-box criterion for spectral gaps\\on periodic lattices}
+\opening{A Lean Formalization and Alternative Proof of a\\One-Box Spectral Gap Criterion for Periodic Lattices}
 \begin{abstract}
-A small excited weight on one periodic box implies a uniform transfer-matrix gap along spatial doublings. The proof compares two traces after interchanging axes. In four dimensions it suffices that the negative logarithm of the largest normalized thermal weight be at most $0.0099$. The estimate applies conditionally to Wilson theory. Establishing the starting bound at a fixed physical scale along continuum refinement remains open.
+We give an alternative proof of a known finite-volume criterion and formalize the four-dimensional spectral argument in Lean~4. At fixed coupling, a negative log leading thermal weight at most $0.0099$ on one four-dimensional box gives a gap along spatial doublings. Earlier purity criteria imply this bound (Section~4). The uniform Wilson starting estimate and continuum mass gap remain open.
 \end{abstract}
 \section{Statement}
 Fix $d\in\{2,3,4\}$ and a single set of couplings. Assume the partition function $Z$ on positive integer periods is invariant under permutations. For each vector $w$ of $d-1$ spatial periods suppose
@@ -90,14 +90,34 @@ Let $P$ average over site transformations. Both $K$ and $S$ commute with $P$. Th
 \paragraph{Scope.}
 At spacing $\epsilon$ the physical bound is $\log(20/19)/(\epsilon L)$. A uniform upper bound on $\epsilon L$ and the starting test at each spacing would give a uniform physical estimate on these boxes. Neither that test nor passage to a continuum theory is proved here. In particular the theorem makes no claim about finite-temperature correlations at arbitrary aspect ratios.
 
-\paragraph{Related work.}
-The tensor renormalization results~\cite{k,e,r} control high-temperature flows. The directional doubling in~\cite{r} motivates comparison, but its input bounds tensor components. Here the hypothesis concerns a trace on one torus. We use no tensor convergence theorem and make no priority claim.
+\paragraph{Formal scope.}
+The Lean theorem \texttt{gap\_from\_Z} assumes summable nonnegative levels, axis exchange and the sufficient two-period test. The direct $U$ version is \texttt{Boxes.gap}. The lower-dimensional certificates check the rational bounds. A separate development proves positivity and symmetry for a Wilson map on continuous real functions. The Hilbert-space realization and trace identity above remain written arguments.
 
-\begin{thebibliography}{9}\small
+\newpage
+\section{Prior criteria and the contribution of this proof}
+We track the excited sum after removing one state. Earlier proofs use purity. For the same spatial section put $V=-\log\sum_i p_i^2$ and $q=1-\sum_i p_i^2$. Since $p_0^2\le\sum_i p_i^2\le p_0$, we have $U\le V\le2U$ and $q\le V$.
+
+\paragraph{Direct comparison.}
+For $L\ge2$ in four dimensions our hypothesis gives $q\le0.0198<1/48$. Maloney's Theorem~4 and Remark~5(ii)~\cite{m} therefore give, for $q>0$,
+\[
+ Lg_k\ge-\log((1152/25)q)\ge-\log(0.912384)>\log(20/19).
+\]
+Zero defect propagates zero defect. Thus the earlier theorem gives a stronger estimate on these inputs. In dimensions two through four, Theorem~E of Daugherty, Ward and Ryan~\cite{dwr} also suffices for $L\ge2$ by setting its initial cap to $2B_d$. The accompanying \texttt{PRIOR.md} and \texttt{check\_prior.py} detail the constants and explain how the same purity argument extends to period one under our assumptions.
+
+\paragraph{Context.}
+The rectangle comparison and purity iteration have antecedents in the $O(4)$ and spin-chain arguments~\cite{open} and multidimensional tests~\cite{grover,bhat}. Tensor renormalization~\cite{k,e,r} uses different input data. Earlier Lean developments include Maloney's scalar recurrence and Rémondière's Wilson and abstract spectral arguments~\cite{rem}. We supply a direct proof with explicit rational bounds and a reusable implementation in this normalization. We claim no priority. The supplement gives separate comparisons for the analytic examples.
+
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{2pt}
 \bibitem{l} M. L\"uscher, \href{https://doi.org/10.1007/BF01614090}{Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories}, Commun. Math. Phys. 54 (1977), 283--292.
 \bibitem{k} T. Kennedy and S. Rychkov, \href{https://arxiv.org/abs/2107.11464}{Tensor RG approach to high-temperature fixed point}.
 \bibitem{e} N. Ebel, \href{https://arxiv.org/abs/2401.04229}{3D Tensor Renormalisation Group at High Temperatures}.
 \bibitem{r} N. Ebel, T. Kennedy and S. Rychkov, \href{https://arxiv.org/abs/2506.03247}{Tensor Renormalization Group Meets Computer Assistance}.
+\bibitem{m} M. Maloney, \href{https://doi.org/10.5281/zenodo.24628312}{A one-box purity criterion, with threshold $1/48$}, 28 November 2026.
+\bibitem{dwr} B. W. Daugherty, G. Ward and S. Ryan, \href{https://doi.org/10.5281/zenodo.25452048}{A Partition-Function Finite-Size Criterion for Wilson Lattice Gauge Theory}, 20 December 2026.
+\bibitem{open} OpenAI, \href{https://github.com/openai/math/tree/main/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026}{Sharp mass bounds for the two-dimensional $O(4)$ model}, (2.7), and \href{https://github.com/openai/math/tree/main/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026}{The periodic spin-one Haldane gap}, September 2026.
+\bibitem{grover} T. Grover, \href{https://arxiv.org/abs/2611.07400}{arXiv:2611.07400}, Sect.~III.
+\bibitem{bhat} D. Bhattacharjee et al., \href{https://doi.org/10.20944/preprints202611.1282.v3}{Preprints 202611.1282, v3}, November 2026.
+\bibitem{rem} K. Rémondière, Lean~4 deposits on \href{https://doi.org/10.5281/zenodo.25628341}{SU(2) small boxes}, \href{https://doi.org/10.5281/zenodo.25703390}{abstract spectra} and \href{https://doi.org/10.5281/zenodo.25706991}{combined criteria}, December 2026.
 \end{thebibliography}
-\noindent{\small AI assisted with the argument, checks and writing. The accompanying notes specify the scope of Lean verification.}
+\noindent{\footnotesize \href{https://doi.org/10.5281/zenodo.25766825}{Release 1.3, DOI 10.5281/zenodo.25766825}. Richardson Dackam used GPT-6.3 Astra for most of the research and Muse Wonder for discussion. The release notes give the AI review history.}
 \end{document}

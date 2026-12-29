@@ -1,16 +1,16 @@
 \input{../style}
-\def\shortname{One-box transfer \quad / \quad Supplement 1.2}
+\def\shortname{One-box transfer \quad / \quad Supplement 1.3}
 \hypersetup{pdfauthor={Nshipyard},pdftitle={Counting states on one Wilson box}}
 \begin{document}
 \begin{center}
-{\small\color{teal}\sffamily NSHIPYARD\quad / \quad MATHEMATICAL PHYSICS \quad / \quad SUPPLEMENT 1.2}\par\vspace{10pt}
+{\small\color{teal}\sffamily NSHIPYARD\quad / \quad MATHEMATICAL PHYSICS \quad / \quad SUPPLEMENT 1.3}\par\vspace{10pt}
 {\LARGE\bfseries\color{ink}Counting states on one Wilson box}\par\vspace{8pt}
 \small Richardson Dackam, Research Director \quad $\cdot$ \quad 29 December 2026\\
 Companion to the one-box criterion [1] \quad $\cdot$ \quad Independent review pending
 \end{center}
 
 \noindent
-The one-box theorem converts a bound on a single thermal sum into a gap along spatial doublings. We express a sufficient count using two periods of the Wilson law. A charged estimate, a reflected time difference and a weak-coupling calculation each control a different part of the problem. The uniform count and the physical mass gap remain open.
+The existing one-box criterion converts a bound on a single thermal sum into a gap along spatial doublings. We revisit the two-period Wilson count of Rémondière [4]. A charged estimate, a reflected time difference and a weak-coupling calculation each control a different part of the problem. The uniform count and the physical mass gap remain open.
 
 \section{The count that would suffice}
 At fixed couplings take spatial width $2L$ in three directions. Let $T$ be the positive trace-class transfer on gauge-invariant states [1,2], $Z_t=\tr T^t$ and $\lambda_0>0$ its largest eigenvalue. Count all levels with multiplicity, including winding states. Put $p_i=\lambda_i^L/Z_L$ and $X_t=\log Z_t-t\log\lambda_0$. Then
@@ -32,7 +32,7 @@ Let $d_1,d_2$ be the mean deficit per temporal plaquette on a varied layer in th
 \textbf{Open estimate.} Prove $V_L\le 99/10000$ uniformly along the required refinements at bounded physical $aL$ for spacing $a$. With axis symmetry and the trace hypotheses of [1], this yields a gap at least $\log(20/19)/(aL)$ on widths $2^{k+1}L$, $k\ge0$. No sign assumption on the integrand enters the identity.
 \newpage
 \section{What local gauge charge costs}
-Use the unreduced temporal-gauge Wilson transfer $S$ with spatial half weights on a finite spatial lattice without self-links and of degree at most six. Its invariant restriction is $T$. Fix a vertex and a compact connected gauge group with a fixed bi-invariant metric. For an irreducible type of positive Casimir $c$ at that vertex and $\beta>0$,
+Following the score estimates in [5,6], use the unreduced temporal-gauge Wilson transfer $S$ with spatial half weights on a finite spatial lattice without self-links and of degree at most six. Its invariant restriction is $T$. Fix a vertex and a compact connected gauge group with a fixed bi-invariant metric. For an irreducible type of positive Casimir $c$ at that vertex and $\beta>0$,
 \[
  \boxed{\displaystyle \norm{S|_c}\le
  \left(1+\frac{c}{C\beta}\right)^{-1/2}\norm T.}
@@ -52,7 +52,7 @@ The inequality follows by pairing with a unit vector and applying Cauchy--Schwar
 \paragraph{Explicit SU(2) case.}
 For the unit three-sphere and normalized fundamental trace, each incident term is a linear coordinate after an orthogonal transformation. Its Laplacian is $-3$ times itself. Thus $C=3d$ works at degree $d$, and the smallest positive Casimir is $3$. In particular the charged norm ratio after $q$ steps is at most $(1+1/(d\beta))^{-q/2}$ for $d>0$. At logarithmic running this vanishes over a fixed positive physical time. The states counted on page 1 are gauge singlets, where the Casimir argument gives no contraction.
 
-A sharper bound is $(d\beta/(d\beta+3/2))^q$. Indeed the relative density is a translate of $e^{z\cos\theta}$ after normalization, since its exponent is linear in the unit quaternion with coefficient length $z\le d\beta$. At $z=0$ all nonconstant modes vanish. Otherwise character integration gives multiplier norm $I_j(z)/I_1(z)$ in dimension $j\ge2$. The consecutive-ratio estimate on page 3 gives $u^2+3u/z\le1$ for each factor $u$. Since $1+u\le2$, this implies $u\le z/(z+3/2)$. Multiply the factors and iterate the invariant restriction to the charged type.
+The Bessel bounds of [7,8] give the sharper estimate $(d\beta/(d\beta+3/2))^q$. Indeed the relative density is a translate of $e^{z\cos\theta}$ after normalization, since its exponent is linear in the unit quaternion with coefficient length $z\le d\beta$. At $z=0$ all nonconstant modes vanish. Otherwise character integration gives multiplier norm $I_j(z)/I_1(z)$ in dimension $j\ge2$. The consecutive-ratio estimate on page 3 gives $u^2+3u/z\le1$ for each factor $u$. Since $1+u\le2$, this implies $u\le z/(z+3/2)$. Multiply the factors and iterate the invariant restriction to the charged type.
 \newpage
 \section{A reflected tick}
 Let $J=J^*$ be a bounded reflection-symmetric insertion, $K=JT^s-T^sJ$ for integer $s>0$, and $b\ge t+2$, $t\ge1$ integers. Set $B=b-t$ and
@@ -69,7 +69,7 @@ $\mathrm{Re}\,\tr(N_i^*N_{i+2})=V_{i+1}^{\rm tick}$. Expanding the squares and t
 For a tick of duration $1/n$ the scaled loss is $n(1-V_1^{\rm tick}/V_0^{\rm tick})$ when the denominator is positive. Positivity alone supplies no uniform lower bound. These norms measure one insertion and need not detect all levels.
 
 \section{A weak-coupling limit on one open square}
-For one open spatial SU(2) square take equal temporal and spatial coupling $\beta$. Tree gauge reduction leaves one conjugacy class with angle $\theta$. Multiplication by $\sqrt{2/\pi}\sin\theta$ takes characters to the flat sine basis. Each of the four links contributes the same normalized convolution eigenvalue $r_j=I_j(\beta)/I_1(\beta)$ for dimension $j\ge1$, by character integration. In $x=\sqrt\beta\,\theta$ the electric kernel is
+We rederive the one-face case of Yates [9]. For one open spatial SU(2) square take equal temporal and spatial coupling $\beta$. Tree gauge reduction leaves one conjugacy class with angle $\theta$. Multiplication by $\sqrt{2/\pi}\sin\theta$ takes characters to the flat sine basis. Each of the four links contributes the same normalized convolution eigenvalue $r_j=I_j(\beta)/I_1(\beta)$ for dimension $j\ge1$, by character integration. In $x=\sqrt\beta\,\theta$ the electric kernel is
 \[
  \frac{2}{\pi\sqrt\beta}\sum_{j\ge1} r_j^4
  \sin(jx/\sqrt\beta)\sin(jy/\sqrt\beta).
@@ -102,9 +102,32 @@ We take the existence construction [3] as input. To apply the transfer result to
 \paragraph{Verification and attribution.}
 The companion Lean files check the conditional spectral theorem, a continuous-function Wilson map, the spectral counting algebra, a scalar consequence of the score estimate and the abstract tick telescope. The Haar integrals, operator identifications, differential estimates and square limit are analytical arguments. Standard inputs include the Wilson transfer construction [2], Peter--Weyl theory, Bessel integral representations and Mehler's formula. We claim no priority. AI assisted with derivation, drafting and verification. Independent human review is pending.
 
-\begin{thebibliography}{9}\small
-\bibitem{one} Nshipyard, \href{https://github.com/Nshipyard/preprint/blob/main/preprints/one-box/paper.pdf}{A one-box criterion for spectral gaps on periodic lattices}, v1 (2026).
+\newpage
+\section{Attribution and comparison}
+\paragraph{Count.}
+The collision probability is the purity used by Maloney [10]. In [4, Sect.~6, Eq.~(2)], set the spatial side to $2L$, the duration to $L$ and $b=\kappa\beta$. The SU(2) layer trace sum has mean $M(1-d_i)$. The earlier difference of trace means therefore gives exactly $M(d_2-d_1)$, with the same two cuts separated by $L$. Page~1 explains the zero-coupling endpoint through rank one and uses normalized unitary characters.
+
+\paragraph{Charge.}
+Shen [5, Sect.~26] bounds the conditional Fourier coefficient by the same Casimir method. Takada [6, Sect.~4] uses a matrix score estimate to bound charged energies. Setting the score covariance bound to $C\beta I$ in his Lemma~4.1 gives $c\norm{m}^2\le C\beta(1-\norm{m}^2)$. Page~2 uses the vertex action to pass to an operator norm. The rational SU(2) factor relaxes the established consecutive-ratio bound [7,8].
+
+\paragraph{Reflected difference.}
+For $H=\mathrm{i}K$, $Z=\tr T^{2(t+b)}$, $\rho=T^{2(t+b)}/Z$ and $p=(t+i)/(t+b)$, cyclicity gives $V_i^{\rm tick}/Z=\tr(\rho^p H\rho^{1-p}H)$. This is the mixed trace in Wigner--Yanase--Dyson skew information [11]. Compare also the commutator identity [12, Eq.~(50.2)]. We use an elementary second-difference sum and claim no priority for the indexed formula.
+
+\paragraph{Open square.}
+Yates [9, Cor.~2(ii), Sect.~6] obtains trace-norm convergence for filled planar graphs. For one face with unit weights his face eigenvalue is $4$, so $2\sinh(\omega/2)=2$ and $e^{-2\omega}=(3-2\sqrt2)^2$. This is precisely the invariant ratio on page~3. Our proof uses the radial character expansion.
+
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{1pt}
+\bibitem{one} Nshipyard, \href{https://doi.org/10.5281/zenodo.25766825}{A Lean Formalization and Alternative Proof of a One-Box Spectral Gap Criterion for Periodic Lattices}, v1.3 (2026).
 \bibitem{transfer} M. L\"uscher, \href{https://doi.org/10.1007/BF01614090}{Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories}, Commun. Math. Phys. 54 (1977), 283--292.
 \bibitem{construction} Yang--Mills Group, \href{https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464}{OpenAI Yang--Mills construction}, revision 3456e5e (2026).
+\bibitem{ref4} K. Rémondière, \href{https://doi.org/10.5281/zenodo.25628353}{SU(2) duration defects and box measurements, v2}.
+\bibitem{ref5} D. Shen, \href{https://doi.org/10.5281/zenodo.24692288}{Wilson Transfer and the Yang--Mills Mass Gap}.
+\bibitem{ref6} Y. Takada, \href{https://doi.org/10.5281/zenodo.25668413}{Weak-Coupling Energies of Static Sources in SU(3) Wilson Lattice Gauge Theory}.
+\bibitem{ref7} L. Eriksson, \href{https://doi.org/10.5281/zenodo.24644543}{Riccati--Bessel bounds for Wilson cylinders, Thm.~4.1}.
+\bibitem{ref8} K. Hornik and B. Grün, \href{https://doi.org/10.1016/j.jmaa.2013.05.070}{Amos-type bounds for modified Bessel function ratios}.
+\bibitem{ref9} B. Yates, \href{https://doi.org/10.5281/zenodo.25582742}{The complete weak-coupling spectrum of the lattice gauge transfer matrix on a planar region}.
+\bibitem{ref10} M. Maloney, \href{https://doi.org/10.5281/zenodo.24628312}{A one-box purity criterion, with threshold $1/48$}.
+\bibitem{ref11} F. Hiai and D. Petz, Convexity of quasi-entropy type functions, \href{https://arxiv.org/abs/1209.0546}{arXiv:1209.0546}.
+\bibitem{ref12} D. Shen, \href{https://doi.org/10.5281/zenodo.25485765}{Wilson Prediction and the Yang--Mills Mass Gap}.
 \end{thebibliography}
 \end{document}

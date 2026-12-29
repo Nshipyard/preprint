@@ -1,10 +1,10 @@
 # Verification supplement 1.1 to the one-box preprint
 
-[Zenodo v1.2 · DOI 10.5281/zenodo.25764800](https://doi.org/10.5281/zenodo.25764800) · [Citation](../CITATION.cff) · [Pre-deposit audit](../AUDIT.md)
+[Zenodo v1.3 · DOI 10.5281/zenodo.25766825](https://doi.org/10.5281/zenodo.25766825) · [Citation](../CITATION.cff) · [v1.2 AI review](../AUDIT.md)
 
-[Manuscript v1](../paper.pdf) · [Axiom report](axioms.log) · [Theorem inventory](Audit.lean) · [Earlier scope](../REVIEW.md)
+[Manuscript v1.3](../paper.pdf) · [Axiom report](axioms.log) · [Theorem inventory](Audit.lean) · [Earlier scope](../REVIEW.md)
 
-The paper, threshold and theorem statement are unchanged. This supplement checks the four-dimensional spectral argument and a separate construction of the Wilson transfer map on continuous real functions. **The operator-to-trace identification is still a paper argument.** The continuum starting bound remains open.
+The threshold, theorem statement and Lean sources are unchanged in the revised paper. This supplement checks the four-dimensional spectral argument and a separate construction of the Wilson transfer map on continuous real functions. **The operator-to-trace identification is still a paper argument.** The continuum starting bound remains open.
 
 ## Spectral theorem in Lean
 
@@ -24,7 +24,7 @@ The paper, threshold and theorem statement are unchanged. This supplement checks
 
 These are two separate results. The formalization has no theorem identifying the levels in Partition with eigenvalues of the Wilson map. It does not complete the complex gauge-invariant L² extension, trace-class proof or equality of every trace power with the periodic Wilson integral. The pointwise time-cycle identity alone cannot give that equality. The lattice instantiation, spatial weight and symmetry of the integrated partition function still require their mathematical arguments. The work supplies no estimate establishing the starting bound for the continuum trajectory.
 
-The checks address the risks of removing degenerate states, using finite sums for an infinite spectrum, and inferring operator positivity just from positive kernel entries. Summability, the Gram argument and the explicit spectrum hypotheses address these separately. The earlier [review](../REVIEW.md) and its exclusions still apply. AI assisted with proofs, review and replay. Independent human verification and assessment of priority remain pending.
+The checks address the risks of removing degenerate states, using finite sums for an infinite spectrum, and inferring operator positivity just from positive kernel entries. Summability, the Gram argument and the explicit spectrum hypotheses address these separately. The earlier [review](../REVIEW.md) and its exclusions still apply. AI assisted with proofs, review and replay. See the [comparison with earlier Lean packages](../COMPARISONS.md). Independent human verification is pending.
 
 ## Replay
 

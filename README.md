@@ -8,23 +8,13 @@
 
 ## Released preprints
 
-### 29 December 2026 · Counting states on one Wilson box
+### 29 December 2026 · One-box v1.3
 
-[Supplement 1.2](preprints/one-box/supplement/supplement.pdf) · [Proof scope and replay](preprints/one-box/supplement/) · [Zenodo v1.2 · DOI 10.5281/zenodo.25764800](https://doi.org/10.5281/zenodo.25764800)
+[A Lean Formalization and Alternative Proof of a One-Box Spectral Gap Criterion for Periodic Lattices](preprints/one-box/paper.pdf)
 
-The two-period identity expresses a sufficient one-box count as an integral of Wilson plaquette differences. The supplement also proves a local charge bound, a reflected tick identity and a weak-coupling limit on one open SU(2) square. The uniform count and physical mass gap remain open. Independent review is pending.
+[Supplement 1.3](preprints/one-box/supplement/supplement.pdf) · [Prior work](preprints/one-box/PRIOR.md) · [Lean and reproduction](preprints/one-box/) · [Zenodo DOI 10.5281/zenodo.25766825](https://doi.org/10.5281/zenodo.25766825)
 
-### One-box verification supplement 1.1 · Prepared 28 December, released 29 December 2026
-
-[Lean verification and limits](preprints/one-box/verification/README.md) · [Unchanged manuscript v1](preprints/one-box/paper.pdf)
-
-Lean checks the conditional four-dimensional spectral transfer and a separate Wilson transfer map on continuous real functions. The operator-to-trace identification and the continuum starting estimate remain outside the verification. Independent review is pending.
-
-### 28 December 2026 · One-box transfer v1
-
-[A one-box criterion for spectral gaps on periodic lattices](preprints/one-box/paper.pdf) · [Reproduction and Lean scope](preprints/one-box/README.md) · [Review and changes](preprints/one-box/REVIEW.md)
-
-Small excited weight on one periodic box implies a uniform transfer-matrix gap along spatial doublings. The four-dimensional starting bound remains open for continuum Yang–Mills. Independent review is pending. Manuscript and notes use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original code uses [MIT](LICENSE-MIT).
+This revision gives an alternative proof of an existing criterion, credits earlier mathematical and Lean work, and documents a fresh replay. Lean checks the conditional four-dimensional spectral argument and a separate Wilson map. The uniform starting estimate and continuum Yang–Mills mass gap remain open.
 
 ### 20 December 2026 · Lattice observations and noise v1
 
