@@ -1,0 +1,28 @@
+Source placeholder scan passed.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking SectionTwo
+Checking Spectrum
+Checking Four
+Checking Partition
+Checking WBase
+Checking WilsonForm
+Checking Gauge
+Checking Links
+Checking Operator
+Checking Adj
+Checking Haar
+Checking Character
+Checking Transfer
+Checking Linear
+Checking Audit
+All 56 axiom reports match.
+'Tick.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tick.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tick.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tick.pairFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tick.rawVanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tick.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneBoxV1.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneBoxV1.twoPeriods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OneBoxV1.chargedSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+All nine supplement reports passed.

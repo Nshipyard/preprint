@@ -1,12 +1,20 @@
 # Preprint history
 
-## December 28, 2026
+## December 29, 2026
 
-### 28 December 2026 · One-box verification supplement 1.1
+### 29 December 2026 · Counting states on one Wilson box
+
+[Supplement 1.2](preprints/one-box/supplement/supplement.pdf) · [Proof scope and replay](preprints/one-box/supplement/)
+
+The two-period identity expresses a sufficient one-box count as an integral of Wilson plaquette differences. The supplement also proves a local charge bound, a reflected tick identity and a weak-coupling limit on one open SU(2) square. The uniform count and physical mass gap remain open. Independent review is pending.
+
+### One-box verification supplement 1.1 · Prepared 28 December, released 29 December 2026
 
 [Lean verification and limits](preprints/one-box/verification/README.md) · [Unchanged manuscript v1](preprints/one-box/paper.pdf)
 
 Lean checks the conditional four-dimensional spectral transfer and a separate Wilson transfer map on continuous real functions. The operator-to-trace identification and the continuum starting estimate remain outside the verification. Independent review is pending.
+
+## December 28, 2026
 
 ### 28 December 2026 · One-box transfer v1
 

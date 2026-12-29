@@ -8,7 +8,13 @@
 
 ## Released preprints
 
-### 28 December 2026 · One-box verification supplement 1.1
+### 29 December 2026 · Counting states on one Wilson box
+
+[Supplement 1.2](preprints/one-box/supplement/supplement.pdf) · [Proof scope and replay](preprints/one-box/supplement/)
+
+The two-period identity expresses a sufficient one-box count as an integral of Wilson plaquette differences. The supplement also proves a local charge bound, a reflected tick identity and a weak-coupling limit on one open SU(2) square. The uniform count and physical mass gap remain open. Independent review is pending.
+
+### One-box verification supplement 1.1 · Prepared 28 December, released 29 December 2026
 
 [Lean verification and limits](preprints/one-box/verification/README.md) · [Unchanged manuscript v1](preprints/one-box/paper.pdf)
 

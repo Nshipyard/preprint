@@ -4,6 +4,12 @@
 
 For a symmetric periodic partition function with positive trace-class transfer operators, small excited weight on one box implies a spectral gap uniform along spatial doublings. In four dimensions the sufficient threshold is 0.0099. The result is conditional. No uniform starting estimate for continuum Yang–Mills is known from this work.
 
+## Supplement 1.2 · Counting states on one Wilson box
+
+[Supplement 1.2](supplement/supplement.pdf) · [Proof scope and replay](supplement/)
+
+The two-period identity expresses a sufficient one-box count as an integral of Wilson plaquette differences. The supplement also proves a local charge bound, a reflected tick identity and a weak-coupling limit on one open SU(2) square. The uniform count and physical mass gap remain open. Independent review is pending.
+
 ## Verification supplement 1.1
 
 [Lean sources, theorem scope and replay](verification/README.md) · [Axiom report](verification/axioms.log)

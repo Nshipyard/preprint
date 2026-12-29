@@ -1,0 +1,110 @@
+\input{../style}
+\def\shortname{One-box transfer \quad / \quad Supplement 1.2}
+\hypersetup{pdfauthor={Nshipyard},pdftitle={Counting states on one Wilson box}}
+\begin{document}
+\begin{center}
+{\small\color{teal}\sffamily NSHIPYARD\quad / \quad MATHEMATICAL PHYSICS \quad / \quad SUPPLEMENT 1.2}\par\vspace{10pt}
+{\LARGE\bfseries\color{ink}Counting states on one Wilson box}\par\vspace{8pt}
+\small Richardson Dackam, Research Director \quad $\cdot$ \quad 29 December 2026\\
+Companion to the one-box criterion [1] \quad $\cdot$ \quad Independent review pending
+\end{center}
+
+\noindent
+The one-box theorem converts a bound on a single thermal sum into a gap along spatial doublings. We express a sufficient count using two periods of the Wilson law. A charged estimate, a reflected time difference and a weak-coupling calculation each control a different part of the problem. The uniform count and the physical mass gap remain open.
+
+\section{The count that would suffice}
+At fixed couplings take spatial width $2L$ in three directions. Let $T$ be the positive trace-class transfer on gauge-invariant states [1,2], $Z_t=\tr T^t$ and $\lambda_0>0$ its largest eigenvalue. Count all levels with multiplicity, including winding states. Put $p_i=\lambda_i^L/Z_L$ and $X_t=\log Z_t-t\log\lambda_0$. Then
+\[
+ e^{-V_L}=\sum_i p_i^2=\frac{Z_{2L}}{Z_L^2},\qquad
+ V_L=2X_L-X_{2L},\qquad X_L\le V_L\le 2X_L .
+\]
+Indeed $0\le X_{2L}\le X_L$ by termwise comparison after normalization. The effective number of states $e^{V_L}$ equals $r$ for $r$ equally weighted states. Even an excitation invisible to one observable enters the sum.
+
+\paragraph{Two periods, one varied layer.}
+Write each temporal factor as $e^{-bD}$ with $D=1-\mathrm{Re}\,\tr\rho(U)/\dim\rho$ for plaquette holonomy $U$ and unitary representation $\rho$. Let $J_b$ replace the temporal coupling $\beta$ on one step by $b$, keeping both spatial half weights. Set
+\[
+ A_b=\tr(J_bT^{L-1}),\qquad B_b=\tr(J_bT^{L-1}J_bT^{L-1}).
+\]
+Let $d_1,d_2$ be the mean deficit per temporal plaquette on a varied layer in these respective integrals. The two layers in $B_b$ agree by translation. At zero, $J_0$ is rank one (the product of the spatial half weights), so $B_0=A_0^2$. At $\beta$, $J_\beta=T$. Differentiating the finite Haar integrals gives $(\log A_b)'=-M d_1$ and $(\log B_b)'=-2M d_2$ with $M=3(2L)^3$. Thus
+\[
+ \boxed{\displaystyle V_L=2M\int_0^\beta (d_2(b)-d_1(b))\,db.}
+\]
+\textbf{Open estimate.} Prove $V_L\le 99/10000$ uniformly along the required refinements at bounded physical $aL$ for spacing $a$. With axis symmetry and the trace hypotheses of [1], this yields a gap at least $\log(20/19)/(aL)$ on widths $2^{k+1}L$, $k\ge0$. No sign assumption on the integrand enters the identity.
+\newpage
+\section{What local gauge charge costs}
+Use the unreduced temporal-gauge Wilson transfer $S$ with spatial half weights on a finite spatial lattice without self-links and of degree at most six. Its invariant restriction is $T$. Fix a vertex and a compact connected gauge group with a fixed bi-invariant metric. For an irreducible type of positive Casimir $c$ at that vertex and $\beta>0$,
+\[
+ \boxed{\displaystyle \norm{S|_c}\le
+ \left(1+\frac{c}{C\beta}\right)^{-1/2}\norm T.}
+\]
+Here $C>0$ depends on the represented group and metric, uniformly in volume. For a disconnected group use the identity component at the vertex. Purely discrete charges are outside this estimate.
+
+\paragraph{Proof.}
+Lift a function to $f_x(g)=f(gx)$ under the vertex action. Haar averaging preserves the integrated squared norm. In the bilinear form the kernel becomes $S(x,g^{-1}hy)$ by simultaneous invariance. Divide the relative kernel by its positive Haar mean $K(x,y)$. Its density is proportional to $e^\phi$. Only the incident temporal factors vary, so bounded second derivatives on the group give $|\Delta\phi|\le C\beta$. Integration by parts yields $\E|\nabla\phi|^2=-\E\Delta\phi\le C\beta$.
+
+For a unit vector $v$ put $F(g)=R(g)v$, $m=\E F$ in the given type. Choose invariant derivatives with $D_j F=A_jF$. Then $\sum A_j A_j^*=cI$ and $\Delta F=-cF$. The scores have mean zero. Integration by parts gives
+\[
+ c m=\E\sum_j(D_j\phi)A_j(F-m),\qquad
+ c^2\norm m^2\le C\beta\,c(1-\norm m^2).
+\]
+The inequality follows by pairing with a unit vector and applying Cauchy--Schwarz. This bounds the matrix Fourier multiplier, hence convolution on the type by Peter--Weyl. Integrate the resulting estimate between the scalar fibre norms. Averaging one endpoint gives $\norm K\le\norm S$. The positive continuous kernel has a nonnegative top eigenfunction by compactness and the Rayleigh quotient. Its full gauge average is nonzero and still a top eigenfunction, so $\norm S=\norm T$. This proves the bound.
+
+\paragraph{Explicit SU(2) case.}
+For the unit three-sphere and normalized fundamental trace, each incident term is a linear coordinate after an orthogonal transformation. Its Laplacian is $-3$ times itself. Thus $C=3d$ works at degree $d$, and the smallest positive Casimir is $3$. In particular the charged norm ratio after $q$ steps is at most $(1+1/(d\beta))^{-q/2}$ for $d>0$. At logarithmic running this vanishes over a fixed positive physical time. The states counted on page 1 are gauge singlets, where the Casimir argument gives no contraction.
+
+A sharper bound is $(d\beta/(d\beta+3/2))^q$. Indeed the relative density is a translate of $e^{z\cos\theta}$ after normalization, since its exponent is linear in the unit quaternion with coefficient length $z\le d\beta$. At $z=0$ all nonconstant modes vanish. Otherwise character integration gives multiplier norm $I_j(z)/I_1(z)$ in dimension $j\ge2$. The consecutive-ratio estimate on page 3 gives $u^2+3u/z\le1$ for each factor $u$. Since $1+u\le2$, this implies $u\le z/(z+3/2)$. Multiply the factors and iterate the invariant restriction to the charged type.
+\newpage
+\section{A reflected tick}
+Let $J=J^*$ be a bounded reflection-symmetric insertion, $K=JT^s-T^sJ$ for integer $s>0$, and $b\ge t+2$, $t\ge1$ integers. Set $B=b-t$ and
+\[
+ N_i=T^{t+i}KT^{b-i},\qquad V_i^{\rm tick}=\norm{N_i}_{\rm HS}^2
+ \quad(0\le i\le B).
+\]
+Since $K^*=-K$, $N_{B-i}=-N_i^*$. Cyclicity gives
+$\mathrm{Re}\,\tr(N_i^*N_{i+2})=V_{i+1}^{\rm tick}$. Expanding the squares and telescoping second differences gives
+\[
+ \boxed{\displaystyle 2(V_0^{\rm tick}-V_1^{\rm tick})
+ =\sum_{i=0}^{B-2}\norm{N_i-N_{i+2}}_{\rm HS}^2.}
+\]
+For a tick of duration $1/n$ the scaled loss is $n(1-V_1^{\rm tick}/V_0^{\rm tick})$ when the denominator is positive. Positivity alone supplies no uniform lower bound. These norms measure one insertion and need not detect all levels.
+
+\section{A weak-coupling limit on one open square}
+For one open spatial SU(2) square take equal temporal and spatial coupling $\beta$. Tree gauge reduction leaves one conjugacy class with angle $\theta$. Multiplication by $\sqrt{2/\pi}\sin\theta$ takes characters to the flat sine basis. Each of the four links contributes the same normalized convolution eigenvalue $r_j=I_j(\beta)/I_1(\beta)$ for dimension $j\ge1$, by character integration. In $x=\sqrt\beta\,\theta$ the electric kernel is
+\[
+ \frac{2}{\pi\sqrt\beta}\sum_{j\ge1} r_j^4
+ \sin(jx/\sqrt\beta)\sin(jy/\sqrt\beta).
+\]
+For $j/\sqrt\beta\to k$, the integer Bessel cosine integral gives $r_j\to e^{-k^2/2}$ by Gaussian domination after rescaling. For tail control, $u=I_{\nu+1}/I_\nu$ is the mean of $z$ under density proportional to $e^{\beta z}(1-z^2)^{\nu-1/2}$ on $[-1,1]$. Integration by parts gives $(2\nu+1)u=\beta\E(1-z^2)\le\beta(1-u^2)$. Thus $u\le e^{-\mathrm{arsinh}((\nu+1/2)/\beta)}$. For $\nu\ge\sqrt\beta\ge1$ this is at most $e^{-1/(2\sqrt\beta)}$, giving an integrable exponential tail in the rescaled sum.
+
+The limiting sine integral is the Dirichlet heat kernel at time two. Spatial half weights converge to $e^{-x^2/4}$ and are bounded by $e^{-x^2/\pi^2}$. Extending by zero gives Hilbert--Schmidt convergence to
+\[
+ (8\pi)^{-1/2}e^{-3(x^2+y^2)/8}(e^{xy/4}-e^{-xy/4}).
+\]
+Mehler's formula on odd functions gives successive odd levels in ratio $r^2$, where $2r/(1+r^2)=1/3$, $0<r<1$. Norm convergence therefore gives $\lambda_1/\lambda_0\to17-12\sqrt2$. The square shrinks physically as $a\to0$.
+\newpage
+\section{What remains to be proved}
+The problem is to control the total excited weight on a growing lattice at a fixed physical scale. In particular, the two-period formula on page 1 requires the signed estimate
+\[
+ L^3\int_0^\beta(d_2-d_1)\,db\le \frac{99}{480000}.
+\]
+Both periods must use the same inherited coupling and spatial width. This is a sufficient test. Its failure would leave the original test on $X_L$ and other approaches available.
+
+\paragraph{Checks on the inference.}
+A rank-one transfer gives $V_L=0$. Two equal top levels with no other states give $V_L=\log 2$, even if an insertion misses one of them. With one top level and $N$ levels of relative weight $q^L$, $0<q<1$, the count is
+\[
+ V_L=2\log(1+Nq^L)-\log(1+Nq^{2L}).
+\]
+A bound on $q$ alone leaves $N$ uncontrolled. This is why even a sharp second-eigenvalue calculation on a microscopic square cannot replace the count. These spectra test the logic without asserting a Wilson realization.
+
+\paragraph{Physical scope.}
+We take the existence construction [3] as input. To apply the transfer result to a selected continuum theory one must cover the required periods, control the thermal contributions and pass the bounds to a total family in that theory. Refinement at fixed physical period precedes the volume limit and then late physical time. Phase selection must be justified. This supplement proves neither that passage nor a positive physical threshold.
+
+\paragraph{Verification and attribution.}
+The companion Lean files check the conditional spectral theorem, a continuous-function Wilson map, the spectral counting algebra, a scalar consequence of the score estimate and the abstract tick telescope. The Haar integrals, operator identifications, differential estimates and square limit are analytical arguments. Standard inputs include the Wilson transfer construction [2], Peter--Weyl theory, Bessel integral representations and Mehler's formula. We claim no priority. AI assisted with derivation, drafting and verification. Independent human review is pending.
+
+\begin{thebibliography}{9}\small
+\bibitem{one} Nshipyard, \href{https://github.com/Nshipyard/preprint/blob/main/preprints/one-box/paper.pdf}{A one-box criterion for spectral gaps on periodic lattices}, v1 (2026).
+\bibitem{transfer} M. L\"uscher, \href{https://doi.org/10.1007/BF01614090}{Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories}, Commun. Math. Phys. 54 (1977), 283--292.
+\bibitem{construction} Yang--Mills Group, \href{https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464}{OpenAI Yang--Mills construction}, revision 3456e5e (2026).
+\end{thebibliography}
+\end{document}
