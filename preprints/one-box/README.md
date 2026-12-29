@@ -1,5 +1,7 @@
 # A one-box criterion for spectral gaps on periodic lattices
 
+[Zenodo v1.2 · DOI 10.5281/zenodo.25764800](https://doi.org/10.5281/zenodo.25764800) · [Citation](CITATION.cff) · [Pre-deposit audit](AUDIT.md)
+
 [Preprint v1](paper.pdf) · [Source](paper.tex) · [Review and changes](REVIEW.md) · [Publication policy](../../PUBLICATION_POLICY.md)
 
 For a symmetric periodic partition function with positive trace-class transfer operators, small excited weight on one box implies a spectral gap uniform along spatial doublings. In four dimensions the sufficient threshold is 0.0099. The result is conditional. No uniform starting estimate for continuum Yang–Mills is known from this work.

@@ -1,5 +1,7 @@
 # Counting states on one Wilson box
 
+[Zenodo v1.2 · DOI 10.5281/zenodo.25764800](https://doi.org/10.5281/zenodo.25764800) · [Citation](../CITATION.cff) · [Pre-deposit audit](../AUDIT.md)
+
 [Supplement 1.2 PDF](supplement.pdf) · [Source](supplement.tex) · [One-box paper](../paper.pdf) · [Lean replay](replay.log) · [Verification 1.1](../verification/)
 
 **Partial result toward the Yang–Mills mass gap.** The conditional theorem propagates a thermal bound along spatial doublings. The missing estimate is a uniform upper bound of 0.0099 on twice the log partition function at period L minus the log partition function at period 2L, on the same spatial box of width 2L at the inherited coupling. This sufficient condition counts all states with multiplicity. The physical gap remains open.

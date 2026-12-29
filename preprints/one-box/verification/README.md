@@ -1,5 +1,7 @@
 # Verification supplement 1.1 to the one-box preprint
 
+[Zenodo v1.2 · DOI 10.5281/zenodo.25764800](https://doi.org/10.5281/zenodo.25764800) · [Citation](../CITATION.cff) · [Pre-deposit audit](../AUDIT.md)
+
 [Manuscript v1](../paper.pdf) · [Axiom report](axioms.log) · [Theorem inventory](Audit.lean) · [Earlier scope](../REVIEW.md)
 
 The paper, threshold and theorem statement are unchanged. This supplement checks the four-dimensional spectral argument and a separate construction of the Wilson transfer map on continuous real functions. **The operator-to-trace identification is still a paper argument.** The continuum starting bound remains open.
